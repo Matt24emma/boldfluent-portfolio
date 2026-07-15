@@ -1,0 +1,956 @@
+/* static/css/home.css - FULLY RESPONSIVE FIXED VERSION */
+/* Your content remains 100% unchanged - only structure and responsive behavior fixed */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* ================= BASE MOBILE-FIRST STYLES (0-480px) ================= */
+.container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: #0f172a;
+    color: white;
+    padding: 2rem 1.5rem;
+    width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+    order: 1;
+}
+
+.intro {
+    width: fit-content;
+    background-color: rgb(36, 60, 116, 0.4);
+    padding: 0.25rem 1rem;
+    border-radius: 25px;
+    text-align: center;
+    font-size: 0.8rem;
+    color: rgb(163, 163, 163);
+}
+
+.intro h2 {
+    margin: 0.5rem 0;
+}
+
+.intro h2 span {
+    font-size: 1.1rem;
+}
+
+.intro h2 small {
+    font-size: 0.7rem;
+}
+
+.header h1 {
+    font-family: poppins, system-ui;
+    font-size: 1.8rem;
+    line-height: 1.3;
+    margin: 1rem 0;
+}
+
+.header h1 span {
+    color: #0066ff;
+    font-weight: bolder;
+}
+
+.header p {
+    text-align: justify;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.header p small {
+    color: #0066ff;
+}
+
+/* Button Container */
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.button-container a {
+    text-decoration: none;
+    color: white;
+}
+
+.btn1 {
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    border: none;
+    background-color: #0066ff;
+    color: white;
+    box-shadow: 0 0 10px rgba(0, 102, 255, 0.5);
+    cursor: pointer;
+    font-weight: 600;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn2 {
+    padding: 0.7rem 1.5rem;
+    border-radius: 8px;
+    border: 1px solid #0066ff;
+    background-color: transparent;
+    color: white;
+    cursor: pointer;
+    display: inline-block;
+    text-align: center;
+}
+
+/* Progress Bars */
+.progress1-container,
+.progress2-container,
+.progress3-container {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 0.5rem 0;
+    font-style: italic;
+    color: rgb(163, 163, 163);
+}
+
+.progressbar1,
+.progressbar2,
+.progressbar3 {
+    flex: 1;
+    min-width: 150px;
+    height: 8px;
+    background-color: rgba(221, 221, 221, 0.2);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progress1 {
+    width: 10%;
+    height: 100%;
+    background-color: #0066ff;
+}
+
+.progress2 {
+    width: 5%;
+    height: 100%;
+    background-color: #0066ff;
+}
+
+.progress3 {
+    width: 1.3%;
+    height: 100%;
+    background-color: #0066ff;
+}
+
+/* Hero Image Section */
+.hero {
+    order: 2;
+    background-color: #1e293b;
+    padding: 0.6rem;
+    border-radius: 8px;
+    margin: 1rem 0;
+}
+
+.heroimg {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    box-shadow: 0 0 10px rgb(20, 35, 56);
+}
+
+.circle {
+    background-color: #963c26;
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+}
+
+.nav-img {
+    padding: 0 1rem;
+}
+
+.nav-img small {
+    color: #0066ff;
+    display: inline-block;
+    margin-top: 1rem;
+}
+
+.nav-img p {
+    color: #afafaf;
+    margin: 0.25rem 0;
+}
+
+/* Stats Section */
+.content2,
+.stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.stats small {
+    font-size: 0.7rem;
+}
+
+.stats h2 {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.material1 span {
+    font-size: 4rem;
+    text-align: center;
+    display: block;
+}
+
+hr {
+    border: none;
+    height: 0.03rem;
+    opacity: 0.4;
+    background-color: #0066ff;
+    margin: 1rem 0;
+}
+
+/* ================= PROBLEM SECTION ================= */
+.ps-hero-text {
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.ps-hero-text span {
+    color: #0066ff;
+    font-weight: 600;
+}
+
+.ps-hero-text h1:nth-child(2) {
+    font-size: 1.5rem;
+    margin: 0.5rem 0;
+}
+
+.ps-hero-text h1:nth-child(3) {
+    font-size: 1.2rem;
+    text-decoration: line-through;
+    color: rgba(51, 51, 51, 0.8);
+}
+
+.ps-hero-text h3 {
+    font-size: 1.3rem;
+    margin-top: 0.5rem;
+}
+
+.ps-content-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 0 1rem;
+    width: 100%;
+}
+
+.ps-content p:first-child,
+.content-testimonial {
+    width: 100%;
+    padding: 1rem;
+    box-shadow: 4px 3px 9px rgba(128, 128, 128, 0.7);
+    line-height: 1.5;
+    font-size: 0.9rem;
+}
+
+.ps-analytics {
+    padding: 1.5rem;
+    box-shadow: 4px 3px 9px rgba(128, 128, 128, 0.7);
+    background-color: #f9fafb;
+    text-align: center;
+    position: relative;
+}
+
+.ps-circle {
+    border: 3.5px dotted #f5dcd5;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+}
+
+.ps-circle h1 {
+    font-size: 1.5rem;
+    color: #e64a19;
+}
+
+.ps-circle h2 {
+    font-size: 0.8rem;
+    margin-top: -0.5rem;
+}
+
+/* ================= PROBLEM SOLVED SECTION ================= */
+.pss-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background-color: #f9fafb;
+    padding: 1.5rem;
+}
+
+.pss-ux {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    box-shadow: 3px 4px 6px gainsboro;
+    position: relative;
+}
+
+.pss-header {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 1rem;
+}
+
+.pss-circle {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: #00ff6a;
+}
+
+.layout1 {
+    background-color: #f1f5f9;
+    width: 60%;
+    height: 8px;
+    border: 0.8px dotted rgba(0, 102, 255, 0.2);
+    margin: 1rem 0;
+}
+
+.layout2 {
+    background-color: #f1f5f9;
+    width: 100%;
+    border: 0.8px dotted rgba(0, 102, 255, 0.2);
+    padding: 1rem;
+    margin: 1rem 0;
+}
+
+.pss-box-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    margin: 1rem 0;
+}
+
+.container1,
+.container2,
+.container3 {
+    padding: 0.5rem;
+    background-color: #f1f5f9;
+    text-align: center;
+    font-size: 0.7rem;
+}
+
+.final-layout {
+    background-color: #0066ff;
+    width: fit-content;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.pss-layouts {
+    padding: 0.5rem;
+    color: white;
+    font-size: 0.8rem;
+}
+
+.question {
+    background-color: #ffffff;
+    padding: 1rem;
+    box-shadow: 3px 4px 6px gainsboro;
+    position: relative;
+    margin-top: 1rem;
+}
+
+.question::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background-color: #0066ff;
+}
+
+/* ================= WHAT WE DO SECTION ================= */
+.Quest-1 {
+    padding: 1rem;
+}
+
+.quest {
+    color: #0066ff;
+    font-weight: bold;
+}
+
+.Quest-1 h1 {
+    font-size: 1.3rem;
+}
+
+.Quest-1 p {
+    font-size: 0.9rem;
+    margin: 0.5rem 0;
+}
+
+.content-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.question-content1,
+.question-content2,
+.question-content3 {
+    background-color: #f8f8f8;
+    padding: 1.2rem;
+    box-shadow: 3px 4px 6px gainsboro;
+    width: 100%;
+}
+
+/* ================= PROOF SECTION ================= */
+.proof-grid-container {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 4px 4px 6px 3px gainsboro;
+    margin: 1rem;
+    padding: 1rem;
+}
+
+.proof-content {
+    padding: 1rem;
+}
+
+.proof-content h2 {
+    font-size: 1.3rem;
+    margin: 0.5rem 0;
+}
+
+.proof-content p {
+    font-size: 0.9rem;
+    color: #3d3d3d;
+}
+
+.task-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.proof-analytics {
+    padding: 1rem;
+}
+
+.proof-analytics button {
+    padding: 0.5rem 1rem;
+    background-color: transparent;
+    border: 1px solid #0066ff;
+    border-radius: 5px;
+    color: #0066ff;
+    margin-top: 1rem;
+}
+
+.all-studies {
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.all-studies button {
+    padding: 0.6rem 1.5rem;
+    background-color: #0066ff;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+/* ================= STRATEGY SECTION ================= */
+.point-header {
+    text-align: center;
+    padding: 1rem;
+}
+
+.point-header h1 {
+    font-size: 1.2rem;
+}
+
+.points-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 1rem;
+}
+
+.point1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.point1-circle {
+    background-color: transparent;
+    border: 2px solid #0066ff;
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.point1-circle .material-symbols-outlined {
+    font-size: 30px;
+    color: #0066ff;
+}
+
+.badge {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background-color: #0066ff;
+    color: white;
+    padding: 0.3rem 0.6rem;
+    font-size: 10px;
+    border-radius: 4px;
+}
+
+.point1-container {
+    text-align: center;
+    padding: 1rem;
+    box-shadow: 3px 4px 6px gainsboro;
+    margin-top: 0.5rem;
+}
+
+/* ================= ENGAGEMENT SECTION ================= */
+.eng-header {
+    text-align: center;
+    padding: 1rem;
+}
+
+.engcontainer {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.eng1,
+.eng2 {
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.eng1 {
+    background-color: white;
+    box-shadow: 3px 4px 6px gainsboro;
+}
+
+.eng2 {
+    background-color: rgba(172, 239, 243, 0.3);
+    box-shadow: 3px 4px 6px rgb(220, 220, 220);
+}
+
+.eng-pt {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.eng1 button,
+.eng2 button {
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    border: none;
+    width: 100%;
+    margin-top: 0.5rem;
+}
+
+.eng1 button {
+    background-color: #e7e7e7;
+}
+
+.eng2 button {
+    background-color: #0066ff;
+    color: white;
+}
+
+/* ================= TESTIMONIAL SECTION ================= */
+.test-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    flex-wrap: wrap;
+}
+
+.money-flex {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.moneycontainer {
+    background-color: #fcfcfc;
+    padding: 1rem;
+    box-shadow: 3px 4px 6px gainsboro;
+    border: 1px solid rgba(51, 51, 51, 0.3);
+}
+
+.test-person {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 0.5rem 0;
+}
+
+.img1 {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid rgba(51, 51, 51, 0.4);
+    background-color: #fafafa;
+}
+
+.test-goal h2 {
+    color: #0066ff;
+    font-size: 1rem;
+}
+
+/* ================= FORM SECTION ================= */
+.for-grid-container {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    background-color: #0f172a;
+    color: white;
+    margin-top: 2rem;
+}
+
+.form-cont1 h1 {
+    font-size: 1.3rem;
+}
+
+.fff {
+    font-size: 0.9rem;
+    color: rgba(187, 187, 187, 0.8);
+}
+
+.fo-contact {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin: 1rem 0;
+}
+
+.form-cont1 button {
+    padding: 0.6rem 1.5rem;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    margin: 1rem 0;
+}
+
+.contact-form {
+    width: 100%;
+    padding: 1.5rem;
+    background: #ffffff;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 0.8rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    width: 100%;
+}
+
+.form-btn {
+    padding: 0.8rem;
+    background: #0066ff;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* ================= TABLET (481px - 768px) ================= */
+@media (min-width: 481px) {
+    .container {
+        padding: 2rem;
+    }
+
+    .header h1 {
+        font-size: 2.2rem;
+    }
+
+    .stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .ps-content-container {
+        padding: 0 2rem;
+    }
+
+    .pss-container {
+        padding: 2rem;
+    }
+
+    .content-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .question-content3 {
+        grid-column: span 2;
+    }
+
+    .proof-grid-container {
+        margin: 2rem;
+    }
+
+    .points-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .engcontainer {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .money-flex {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .for-grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+}
+
+/* ================= DESKTOP (769px - 1024px) ================= */
+@media (min-width: 769px) {
+    .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+        padding: 3rem 4rem;
+    }
+
+    .hero-section {
+        order: 1;
+    }
+
+    .hero {
+        order: 2;
+    }
+
+    .header h1 {
+        font-size: 2.5rem;
+    }
+
+    .ps-content-container {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .pss-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+
+    .content-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .question-content3 {
+        grid-column: span 1;
+    }
+
+    .proof-grid-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+    }
+
+    .points-container {
+        grid-template-columns: repeat(3, 1fr);
+        padding: 2rem;
+    }
+
+    .engcontainer {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        padding: 2rem;
+    }
+
+    .money-flex {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ================= LARGE DESKTOP (1025px+) ================= */
+@media (min-width: 1025px) {
+    .container {
+        padding: 4rem 6rem;
+        gap: 4rem;
+    }
+
+    .header h1 {
+        font-size: 3rem;
+    }
+
+    .ps-content-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 3rem;
+        padding: 2rem 4rem;
+    }
+
+    .pss-container {
+        padding: 4rem;
+        gap: 3rem;
+    }
+
+    .Quest-1 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 2rem 4rem;
+    }
+
+    .Quest-1 p {
+        width: 40%;
+    }
+
+    .content-container {
+        padding: 2rem 4rem;
+    }
+
+    .proof-grid-container {
+        margin: 3rem 4rem;
+        gap: 3rem;
+    }
+
+    .eng-header {
+        padding: 2rem;
+    }
+
+    .engcontainer {
+        padding: 2rem 4rem;
+    }
+
+    .test-header {
+        padding: 2rem 4rem;
+    }
+
+    .money-flex {
+        padding: 2rem 4rem;
+        gap: 2rem;
+    }
+
+    .for-grid-container {
+        padding: 3rem 4rem;
+        gap: 4rem;
+    }
+
+    .contact-form {
+        padding: 2rem;
+    }
+}
+
+/* ================= UTILITY CLASSES ================= */
+.button-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.list,
+.button {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.test-icon {
+    display: flex;
+    gap: 1rem;
+}
+
+.res {
+    text-align: center;
+}
+
+.task1 {
+    color: #0066ff;
+    font-weight: 900;
+    font-size: 0.8rem;
+}
+
+.goal {
+    color: #646464;
+    font-size: 0.7rem;
+}
+
+/* Fix overflow issues */
+img,
+.heroimg,
+.material1 span {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Fix horizontal scroll */
+body {
+    overflow-x: hidden;
+}
+
+/* Fix button consistency */
+button,
+.btn1,
+.btn2,
+.form-btn,
+.all-studies button {
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn1:hover,
+.form-btn:hover,
+.all-studies button:hover {
+    background-color: #0052cc;
+    transform: translateY(-1px);
+}
+
+.btn2:hover {
+    background-color: rgba(0, 102, 255, 0.1);
+}

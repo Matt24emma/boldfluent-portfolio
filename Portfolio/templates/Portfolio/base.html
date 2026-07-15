@@ -1,0 +1,719 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    {% block title %}<title>Document</title>{% endblock %}
+    {% block extra-css %}{% endblock %}
+    <!-- Google Material Symbols -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+
+<body>
+
+    <!------------------------------------------This is navbar block ----------------------------------------->
+    {% block navbar %}
+    <div class="navsection">
+
+        <div class="logo">
+            <h2>
+                Emmanuel Matthew
+                <span class="divider"></span>
+                <small>BoldFluent Network</small>
+            </h2>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="{% url 'portfolio:home' %}">Home</a></li>
+                <li><a href="{% url 'portfolio:about' %}">About</a></li>
+                <li><a href="{% url 'portfolio:blog' %}">Blog</a></li>
+                <li><a href="{% url 'portfolio:service' %}">Service</a></li>
+                <li><a href="{% url 'portfolio:pricing' %}">Pricing</a></li>
+            </ul>
+        </nav>
+
+        <div class="navcta">
+            <button class="btn navcta-btn">Work With Me</button>
+        </div>
+    </div>
+    {% endblock %}
+    <!------------------------------------------This is end of  navbar block ----------------------------------------->
+
+
+    <!------------------------------------------This is  block Content for (home.html)----------------------------------------->
+    {% block content %}
+
+    {% block content2 %}
+    {% endblock %}
+
+    {% block content3 %}
+    {% endblock %}
+
+    {% endblock %}
+    <!------------------------------------------This is the end of block Content for (home.html)----------------------------------------->
+
+
+
+
+    <!------------------------------------------This is Problem-section  block for (home.html)----------------------------------------->
+    {% block problem-section %}
+
+    {% endblock %}
+    <!------------------------------------------This is Problem-section  block for (home.html)----------------------------------------->
+
+    <!-- this is the (problem we solve section)-->
+
+    {% block problem-solved %}
+
+    {% endblock %}
+
+    <!-- this is the end of the (problem we solve section)-->
+
+    <!-- this is what we do section-->
+    {% block Questions %}
+
+    {% endblock %}
+    <!-- this is the end of what we do section-->
+
+
+    <!-- this is proof section-->
+    {% block proof-section %}
+
+    {% endblock %}
+    <!-- this is the end of proof section-->
+
+    <!-- this is how i work section-->
+    {% block strategy %}
+
+    {% endblock %}
+    <!-- this is the end of how i work section-->
+
+    <!-- this is engagement section-->
+    {% block engagement %}
+
+    {% endblock %}
+    <!-- this is the end of engagement section-->
+
+
+    <!-- this is testimonial section-->
+    {% block testimonial %}
+
+    {% endblock %}
+    <!-- this is the end of testimonial section-->
+
+    <!-- this is form section -->
+    {% block form %}
+
+    {% endblock %}
+    <!-- this is the end of form section -->
+
+
+
+    <!-- this is About Page section..................................................................-->
+
+    {% block about %}
+    {% endblock %}
+
+    {% block service %}
+    {% endblock %}
+
+    {% block partner %}
+    {% endblock %}
+
+    {% block position %}
+    {% endblock %}
+
+    {% block call %}
+    {% endblock %}
+
+    <!-- this is the end of About Page section..................................................................-->
+
+
+    <!--============ this is blog page==============-->
+
+
+    <!-- this is blog-hero section-->
+    {% block hero %}
+
+    {% endblock %}
+
+    <!-- this is the end of blog-hero section-->
+
+
+
+
+    <!--================= this is the end of blog page==============-->
+
+
+
+    <!-- this is Service Page-->
+
+
+    <!-- this is Service hero-->
+    {% block service-page %}
+
+    {% endblock %}
+    <!-- this is the end of Service hero-->
+
+    <!-- this is the end of Service Page-->
+
+
+
+    <!-- this is pricing page section-->
+    {% block pricing %}
+
+    {% endblock %}
+    <!-- this is the end of pricing page section-->
+
+
+    <!-- this is conversion page section-->
+    {% block conversion %}
+
+    {% endblock %}
+    <!-- this is the end of conversion page section-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    {% block footer %}
+    <footer class="footer">
+        <hr>
+        <div class="footer-grid">
+
+            <div class="brand">
+                <h2>Emmanuel Matthew</h2>
+                <p>Strategic web development focused on conversion,
+                    clarity, and bottom-line growth.</p>
+                <div class="brand-icons">
+                    <span class="material-symbols-outlined">language</span>
+                    <span class="material-symbols-outlined">monitor</span>
+                    <span class="material-symbols-outlined">business_center</span>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h4>Platform</h4>
+                <a href="{% url 'portfolio:about' %}">About</a>
+                <a href="{% url 'portfolio:service' %}">Services</a>
+                <a href="#">Case Studies</a>
+                <a href="#">Blog</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Services</h4>
+                <a href="#">Positioning</a>
+                <a href="#">CRO Audit</a>
+                <a href="#">Custom Dev</a>
+                <a href="#">Performance</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Support</h4>
+                <a href="#">Contact</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+
+            <div class="footer-column">
+                <h4>Status</h4>
+                <button>Available for Q4</button>
+            </div>
+
+        </div>
+        <hr>
+    </footer>
+
+    {% endblock %}
+
+
+
+    {% block extra-js %}
+
+    {% endblock %}
+    <script>
+
+
+        function getCookie(name) {
+            let cookieValue = null;
+            if (document.cookie && document.cookie !== "") {
+                const cookies = document.cookie.split(";");
+                for (let i = 0; i < cookies.length; i++) {
+                    const cookie = cookies[i].trim();
+
+                    if (cookie.substring(0, name.length + 1) === (name + "=")) {
+                        cookieValue = decodeURIComponent(cookie.substring(name.length + 1));
+                        break;
+                    }
+                }
+            }
+            return cookieValue;
+        }
+
+        const csrftoken = getCookie("csrftoken");
+
+
+        function getOrCreateVisitorId() {
+            let visitorId = localStorage.getItem('visitor-id');
+
+            if (!visitorId) {
+                visitorId = 'visitor-' +
+                    Math.random().toString(36).substring(2, 15) +
+                    Math.random().toString(36).substring(2, 15);
+
+                localStorage.setItem('visitor-id', visitorId);
+                console.log('New visitor! ID:', visitorId);
+            } else {
+                console.log('Returning visitor! ID:', visitorId);
+            }
+
+            return visitorId;
+        }
+        getOrCreateVisitorId()
+
+
+        function deviceType() {
+            const isMobile = window.matchMedia("(max-width: 767px)").matches;
+            const isTablet = window.matchMedia("(min-width: 768px) and (max-width: 1024px)").matches;
+            const hasTouch = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+            if (isMobile && hasTouch) {
+                console.log('mobile');
+                return 'mobile';
+            }
+            else if (isTablet && hasTouch) {
+                console.log('tablet');
+                return 'tablet';
+            }
+            else {
+                console.log('desktop');
+                return 'desktop';
+            }
+        }
+
+        deviceType();
+
+
+        function getuserAgent() {
+            console.log(navigator.userAgent)
+            return navigator.userAgent;
+        }
+        getuserAgent()
+
+
+
+
+        async function getLocation() {
+            const response = await fetch("/Portfolio/detect-location/");
+            const data = await response.json();
+
+            return data;
+        }
+
+
+        function getBrowserInfo() {
+            const ua = navigator.userAgent;
+            let browser = "Unknown";
+
+            if (ua.indexOf("Chrome") > -1) browser = "Chrome";
+            else if (ua.indexOf("Firefox") > -1) browser = "Firefox";
+            else if (ua.indexOf("Safari") > -1) browser = "Safari";
+            else if (ua.indexOf("Edg") > -1) browser = "Edge";
+
+            console.log("Detected Browser:", browser);
+
+            // Check operating system
+            let os = "Unknown";
+
+            if (ua.indexOf("Windows") > -1) os = "Windows";
+            else if (ua.indexOf("Mac") > -1) os = "Mac";
+            else if (ua.indexOf("Linux") > -1) os = "Linux";
+            else if (ua.indexOf("iPhone") > -1 || ua.indexOf("iPad") > -1) os = "iOS";
+            else if (ua.indexOf("Android") > -1) os = "Android";
+
+            console.log("Detected OS:", os);
+
+            const result = {
+                browser: browser,
+                operatingSystem: os,
+                fullUserAgent: ua
+            };
+
+
+            return result;
+        }
+        getBrowserInfo();
+
+
+
+        async function getLocation() {
+            const data = await fetch("/Portfolio/detect-location/").then(r => r.json());
+            console.log("Location from Django:", data);
+        }
+
+        getLocation();  // call the async function
+
+
+        function updateVisitCount() {
+            let visitCount = localStorage.getItem('visit_count'); // key should match
+
+            if (visitCount) {
+                visitCount = parseInt(visitCount) + 1;
+            } else {
+                visitCount = 1;
+            }
+
+            localStorage.setItem('visit_count', visitCount);
+            console.log(`This is how many times i have visited #${visitCount}`); // backticks for template literal
+            return visitCount;
+        }
+
+        updateVisitCount();
+
+
+
+
+        function getUtmParameters() {
+            const urlParams = new URLSearchParams(window.location.search);
+
+            const utmData = {
+                utm_source: urlParams.get('utm_source') || '',
+                utm_medium: urlParams.get('utm_medium') || '',
+                utm_campaign: urlParams.get('utm_campaign') || '',
+                utm_term: urlParams.get('utm_term') || '',
+                utm_content: urlParams.get('utm_content') || ''
+            };
+
+            if (document.referrer) {
+                utmData.referrer = document.referrer;
+            }
+
+            if (utmData.utm_source) {
+                console.log('Found UTM data:', utmData);
+            }
+
+            return utmData;
+        }
+
+
+        const utm = getUtmParameters();
+        if (utm.utm_source) {
+            localStorage.setItem("utmData", JSON.stringify(utm));
+        }
+
+
+        const savedUTM = JSON.parse(localStorage.getItem("utmData"));
+        console.log("Saved UTM:", savedUTM);
+
+
+
+        function getCurrentPageInfo() {
+            return {
+                url: window.location.pathname,
+                title: document.title,
+                referrer: document.referrer
+            };
+        }
+
+        console.log(getCurrentPageInfo()); // optional: see output
+
+        function trackScrollDepth() {
+            let maxScroll = 0;
+            window.addEventListener('scroll', function () {
+                const scrollTop = window.scrollY;
+                const windowHeight = window.innerHeight;
+                const documentHeight = document.documentElement.scrollHeight;
+                const scrollPercent = Math.round((scrollTop / (documentHeight - windowHeight)) * 100);
+
+                if (scrollPercent > maxScroll) {
+                    maxScroll = scrollPercent;
+
+                    if ([25, 50, 75, 100].includes(scrollPercent)) {
+                        console.log(` Just Read the scroll scroll depth ${scrollPercent}% of page`);
+                    }
+                }
+            });
+        }
+
+        trackScrollDepth();
+
+        function timeonPage() {
+            const startTime = Date.now();
+            window.addEventListener('beforeunload', function () {
+                const timeSpent = Math.round((Date.now() - startTime) / 1000);
+                console.log(` time spent ${timeSpent} seconds on page`);
+                alert(`You spent ${timeSpent} seconds on this page`);
+                return timeSpent;
+            })
+        }
+        timeonPage()
+
+        async function trackVisitor() {
+
+            try {
+
+                const visitorid = getOrCreateVisitorId();
+                const device = deviceType();
+                const browserInfo = getBrowserInfo();
+                const utmData = getUtmParameters();
+                const visitcount = updateVisitCount();
+                const pageInfo = getCurrentPageInfo();
+
+                const location = await getLocation();
+
+                const visitorData = {
+                    visitor_id: visitorid,
+                    ip_address: location?.ip || "",
+                    user_agent: browserInfo.fullUserAgent,
+                    visit_count: visitcount,
+                    country: location?.country || "",
+                    city: location?.city || "",
+
+                    utm_source: utmData.utm_source,
+                    utm_medium: utmData.utm_medium,
+                    utm_campaign: utmData.utm_campaign,
+
+                    deviceType: device,
+                    current_page: pageInfo.url,
+                    page_title: pageInfo.title,
+                    referrer: pageInfo.referrer,
+
+                    browser: browserInfo.browser,
+                    operating_system: browserInfo.operatingSystem
+                };
+
+                console.log("Visitor Data:", visitorData);
+
+                await fetch("/Portfolio/track-visitor/", {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "X-CSRFToken": csrftoken
+                    },
+                    body: JSON.stringify(visitorData)
+                });
+
+            } catch (error) {
+                console.log("Tracking error:", error);
+            }
+        }
+
+        trackVisitor();
+
+
+
+
+        /* navbar.js - Mobile menu toggle functionality */
+        // Professional hamburger menu toggle for responsive navbar
+        document.addEventListener('DOMContentLoaded', function () {
+            // Create hamburger button if it doesn't exist
+            let menuToggle = document.querySelector('.menu-toggle');
+            const nav = document.querySelector('nav');
+            const navsection = document.querySelector('.navsection');
+
+            if (!menuToggle) {
+                menuToggle = document.createElement('button');
+                menuToggle.className = 'menu-toggle';
+                menuToggle.setAttribute('aria-label', 'Toggle navigation menu');
+                menuToggle.setAttribute('aria-expanded', 'false');
+
+                // Create hamburger icon spans
+                for (let i = 0; i < 3; i++) {
+                    const span = document.createElement('span');
+                    menuToggle.appendChild(span);
+                }
+
+                // Insert before navcta or at appropriate position
+                const navcta = document.querySelector('.navcta');
+                if (navcta && navsection) {
+                    navsection.insertBefore(menuToggle, navcta.nextSibling);
+                } else if (navsection) {
+                    navsection.appendChild(menuToggle);
+                }
+            }
+
+            // Toggle menu function
+            function toggleMenu() {
+                if (!nav || !menuToggle) return;
+
+                const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+                menuToggle.classList.toggle('active');
+                nav.classList.toggle('active');
+                menuToggle.setAttribute('aria-expanded', !isExpanded);
+
+                // Prevent body scroll when menu is open on mobile
+                if (window.innerWidth <= 768) {
+                    if (!isExpanded) {
+                        document.body.style.overflow = 'hidden';
+                    } else {
+                        document.body.style.overflow = '';
+                    }
+                }
+            }
+
+            // Add click event listener
+            menuToggle.addEventListener('click', toggleMenu);
+
+            // Close menu when clicking on a link (for better UX)
+            const navLinks = document.querySelectorAll('nav ul li a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function () {
+                    if (window.innerWidth <= 768) {
+                        toggleMenu();
+                        document.body.style.overflow = '';
+                    }
+                });
+            });
+
+            // Close menu on window resize if screen becomes larger
+            window.addEventListener('resize', function () {
+                if (window.innerWidth > 768) {
+                    if (nav && nav.classList.contains('active')) {
+                        nav.classList.remove('active');
+                        document.body.style.overflow = '';
+                    }
+                    if (menuToggle && menuToggle.classList.contains('active')) {
+                        menuToggle.classList.remove('active');
+                        menuToggle.setAttribute('aria-expanded', 'false');
+                    }
+                }
+            });
+
+            // Handle escape key to close menu
+            document.addEventListener('keydown', function (e) {
+                if (e.key === 'Escape' && nav && nav.classList.contains('active')) {
+                    toggleMenu();
+                    document.body.style.overflow = '';
+                }
+            });
+        });
+
+        // ========== ADDITIONAL PROFESSIONAL ENHANCEMENTS (YOUR CONTENT UNCHANGED) ==========
+
+        // Smooth scroll for anchor links
+        document.addEventListener('DOMContentLoaded', function () {
+            const allLinks = document.querySelectorAll('a[href^="#"]');
+            allLinks.forEach(link => {
+                link.addEventListener('click', function (e) {
+                    const hash = this.getAttribute('href');
+                    if (hash === '#') return;
+                    const targetElement = document.querySelector(hash);
+                    if (targetElement) {
+                        e.preventDefault();
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        });
+
+        // Add active class to current navigation link
+        document.addEventListener('DOMContentLoaded', function () {
+            const currentPath = window.location.pathname;
+            const navLinks = document.querySelectorAll('nav ul li a');
+
+            navLinks.forEach(link => {
+                const linkPath = link.getAttribute('href');
+                if (linkPath && currentPath.includes(linkPath) && linkPath !== '/') {
+                    link.style.color = '#0066ff';
+                    link.style.fontWeight = '600';
+                } else if (linkPath === '/' && currentPath === '/') {
+                    link.style.color = '#0066ff';
+                    link.style.fontWeight = '600';
+                }
+            });
+        });
+
+        // Lazy load images for better performance
+        document.addEventListener('DOMContentLoaded', function () {
+            if ('IntersectionObserver' in window) {
+                const imageObserver = new IntersectionObserver((entries, observer) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            const dataSrc = img.getAttribute('data-src');
+                            if (dataSrc) {
+                                img.src = dataSrc;
+                                img.removeAttribute('data-src');
+                            }
+                            imageObserver.unobserve(img);
+                        }
+                    });
+                });
+
+                document.querySelectorAll('img[data-src]').forEach(img => {
+                    imageObserver.observe(img);
+                });
+            }
+        });
+
+        // Add scroll shadow to navbar
+        document.addEventListener('DOMContentLoaded', function () {
+            const navsection = document.querySelector('.navsection');
+            if (navsection) {
+                window.addEventListener('scroll', function () {
+                    if (window.scrollY > 10) {
+                        navsection.style.boxShadow = '0 4px 20px rgba(0, 0, 0, 0.1)';
+                        navsection.style.transition = 'box-shadow 0.3s ease';
+                    } else {
+                        navsection.style.boxShadow = 'none';
+                    }
+                });
+            }
+        });
+
+        // Work With Me button click handler (customize as needed)
+        document.addEventListener('DOMContentLoaded', function () {
+            const workBtn = document.querySelector('.navcta-btn');
+            if (workBtn) {
+                workBtn.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    console.log('Work With Me button clicked');
+                    // Add your custom logic here (e.g., open modal, scroll to contact form, redirect)
+                    // Example: document.querySelector('#contact-section')?.scrollIntoView({ behavior: 'smooth' });
+                });
+            }
+        });
+
+        // Ensure main content doesn't overlap with fixed navbar on scroll
+        document.addEventListener('DOMContentLoaded', function () {
+            const navHeight = document.querySelector('.navsection')?.offsetHeight || 0;
+            const mainContent = document.querySelector('.main-cont');
+            if (mainContent && window.innerWidth <= 768) {
+                mainContent.style.paddingTop = '0px';
+            }
+        });
+
+    </script>
+</body>
+
+</html>

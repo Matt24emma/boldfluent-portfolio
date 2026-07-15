@@ -1,0 +1,94 @@
+{% extends 'Portfolio/base.html' %}
+{% load static %}
+{% block extra-css %}
+    <link rel="stylesheet" href="{% static 'css/conversion.css' %}">
+{% endblock %}
+
+
+{% block conversion %}
+    <div class="conversion-container">
+
+        <div class="conversion-content">
+            <span class="conv">Available for Q4 Projects</span>
+            <h1>Let's Build Something <span>That Converts</span></h1>
+            <p>Tell me about your project. I help businesses turn websites into revenue-generating assets through strategic
+                design and
+                development.</p>
+            <button>Start your journey below<span class="material-symbols-outlined">south</span></button>
+        </div>
+        
+        <div class="conversion-media">
+            <img src="{%static 'images/conversion.png' %}" alt="">
+        </div>
+
+    </div>
+
+    <div class="form-container">
+        <h1>Project Inquiry Form</h1>
+        <p>Fill out the details below to see if we're a good 
+            fit for your next big move.</p>
+    
+    <form action="" method="post">
+        {% csrf_token %}
+        <div class="form-content">
+
+            <div class="info-1">
+            
+                <div class="f1">
+            
+                    <div class="name"><label for="fullname">Full Name</label>
+                        <input type="text" id="fullname" placeholder="John Doe" name="fullname">
+                    </div>
+            
+                    <div class="name"><label for="email">Email Address</label>
+                        <input id="email" type="text" placeholder="john@company.com" name="email">
+                    </div>
+            
+                </div>
+            
+                <div class="2f">
+                    <div class="name"><label for="company">Company / Brand Name</label>
+                        <input id="company" type="text" placeholder="Acme Corp" name="company">
+                    </div>
+            
+                    <div class="name"><label for="url">Website URL <span>Optional</span></label>
+                        <input id="url" type="text" placeholder="www.yourlink.com" name="website">
+                    </div>
+                </div>
+            
+            </div>
+            
+            <div class="info-1">
+            
+                <div class="1f">
+            
+                    <div class="name"><label for="project_goal">What are you looking to build?</label>
+                        <input id="project_goal" type="text" placeholder="Marketing Website" name="project-goal">
+                    </div>
+            
+                    <div class="name"><label for="budget">Project Budget</label>
+                        <input id="budget" type="text" placeholder="$2,500+" name="budget">
+                    </div>
+            
+                </div>
+            
+                <div class="2f">
+                    <div class="name"><label for="project-timeline">Project Timeline</label>
+                        <input id="project-timeline" type="text" placeholder="ASAP" name="project-timeline">
+                    </div>
+            
+                    <div class="name"><label for="project-description">Project Description</label>
+                        <input id="project-description" type="text"placeholder="Tell me about your goals, audience, and what you want this project to achieve." name="project-description">
+                    </div>
+                </div>
+            
+            </div>
+            <button id="project">Start My Project</button>
+
+        </div>
+    </form>
+    </div>
+    
+{% endblock %}
+
+

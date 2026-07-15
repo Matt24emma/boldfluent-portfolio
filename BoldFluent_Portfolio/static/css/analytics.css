@@ -1,0 +1,22 @@
+body {
+    font-family: system-ui;
+    /*background-color: yellow;
+    /**/
+}
+
+.visitor-count {
+    background-color: #1e1e2f;
+    /* match dark card background */
+    color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 250px;
+}
+
+.visitor-count canvas {
+    width: 100% !important;
+    display: block;
+    /* make canvas fill container width */
+    height: 50px !important;
+    /* line chart height */
+}

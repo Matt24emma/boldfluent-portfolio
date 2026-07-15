@@ -1,0 +1,867 @@
+body {
+    /*background-color: yellow;*/  
+    font-family: system-ui;
+}
+
+/* This is hero section */
+.hero-container {
+    background-color: #0f172a;
+    color: white;
+    padding: 0.8rem;
+}
+
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    margin: 0.8rem;
+}
+
+.hero-content p {
+    margin-top: -1rem;
+    font-size: 0.9rem;
+}
+
+
+.search {
+    margin-top: -0.8rem;
+    display: flex;
+    gap: 0.8rem;
+    align-items: center;
+    margin: 0.8rem;
+    border: 0.5px solid rgb(255, 255, 255, 0.09);
+    background: transparent;
+    border-radius: 15px;
+}
+
+.search input {
+    padding: 0.5rem 2rem;
+    background: transparent;
+    border: none;
+    width: 100%;
+    margin-left: -1rem;
+}
+
+.search input:focus {
+    border: none;
+    outline: none;
+}
+
+.search input::placeholder {
+    color: white;
+
+}
+
+.button-category {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+.button-category button {
+    margin: 0.8rem;
+    margin-bottom: 0.4rem;
+    padding: 0.3rem 1rem;
+    text-align: center;
+    border: none;
+    background-color: #0c1322;
+    border-radius: 20px;
+    color: white;
+}
+
+.active {
+    background-color: #0066ff;
+}
+/* This is the end of hero section*/
+
+
+/* This is blog section */
+.blog {
+    background-color: #111a36;
+    color: white;
+    padding: 0.8rem;
+    box-shadow:  3px 4px 6px gainsboro;
+}
+
+.blog-media {
+    margin-bottom: 1rem;
+}
+
+.main-image img {
+    width: 100%;
+}
+
+
+
+#con {
+    background-color: transparent;
+    border: 1px solid rgb(0, 102, 255, 0.40);
+    padding: 0.2rem 0.5rem;
+    border-radius: 15px;
+}
+
+.blog-content h1 {
+    font-size: 1.2rem;
+    font-family: poppins;
+}
+
+.blog p {
+    font-size: 0.9rem;
+    text-align: justify;
+}
+
+.blog-details {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 80%;
+}
+
+
+.img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+.img img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+
+.p-blog{
+    display: flex;
+    gap: 0.5rem;
+    align-content: center;
+    align-items: center;
+}
+
+.p-deta{
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-top: -1.3rem;
+}
+
+.p-blog span {
+    font-size: 1rem;
+}
+
+.blog-button {
+    display: flex;
+    gap: 1rem;
+}
+
+.blog-button button {
+    padding: 0.3rem 0.9rem;
+    border: none;
+    border-radius: 5px;
+}
+
+#download {
+    background-color: #0066ff;
+    color: white;
+}
+
+#read-more {
+    background-color: #0c1322;
+    color: white;
+}
+/* This is the end of blog section */
+
+
+
+/* This is is latest blog section */
+
+.blog-latest h3 {
+    font-size: 1.6rem;
+    margin-left: 0.8rem;
+}
+
+.latest-1, .latest-2 {
+    margin: 0.5rem;
+}
+.lat1icons {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0.8rem;
+}
+
+.lat-content {
+    background-color: #111a36;
+    padding: 0.8rem;
+    color: white;
+}
+
+.lat-content h1 {
+    font-size: 1.3rem;
+}
+
+.la-1-img {
+    width: 100%;
+}
+
+.lat-main-img img {
+    width: 100%;
+}
+
+#latest-btn {
+    padding: 0.3rem 0.8rem;
+    background-color: #0066ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+/* This is the end of is latest blog section*/
+
+
+/* This is resources section */
+    .resources {
+        display: block;
+        padding: 0.8rem;
+        box-shadow:  3px 4px 6px gainsboro;
+        margin: 0.9rem;
+    }
+
+    .news-letter {
+        background-color: #0066ff;
+        padding: 0.8rem;
+        box-shadow:  6px 4px 6px gainsboro;
+    }
+
+    .news-letter h3 {
+        font-size: 1.3rem;
+    }
+
+    .news-letter p {
+        font-size: 0.8rem;
+    }
+
+    .news-letter input {
+        padding: 0.3rem 1rem;
+        border: none;
+        border-radius: 3px;
+    }
+
+    .news-letter input::placeholder {
+        color: black;
+    }
+
+    .news-letter input:focus {
+    border-color: #0066ff;
+    outline: none;
+    }
+
+    .news-letter button {
+        padding: 0.4rem 1rem;
+        border: none;
+        margin-top: 0.8rem;
+    }
+
+/* This is the end of blog-latest section*/
+
+/* This is the end of resources section*/
+
+
+
+
+
+
+/* This is small screen media */
+@media (min-width: 480px) {
+    body {
+    /*background-color: yellow;
+        /**/
+    }
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.hero-cont{
+    align-items: center;
+}
+
+    
+}
+/* This is the end of small screen media*/
+
+
+
+
+
+
+/* This is tablet screen media */
+@media (min-width: 768px) {
+    body{
+    /*background-color: blue;
+        /**/
+    }
+
+
+/* This is hero section */
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0.8rem;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+}
+
+.hero-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.3rem 0.8rem;
+    align-items: center;
+    margin: 0.8rem;
+    width: 50%;
+    border: 0.5px solid rgb(255, 255, 255, 0.09);
+    border-radius: 15px;
+}
+
+.button-category {
+    display: flex;
+    align-items: center;
+    align-self: center;
+}
+
+/* This is the end of hero section*/
+
+
+
+
+/* This is blog section */
+.blog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+.blog-content {
+    padding: 1.3rem;
+    margin-left: -5rem;
+    background-color: #111a36;
+}
+
+
+.blog-content h1 {
+    font-size: 1.3rem;
+    font-family: poppins;
+    padding-left: 0;
+}
+
+.blog p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.blog-details {
+    border-bottom: 1px solid rgb(0, 102, 255, 0.2);
+}
+
+.blog-media {
+    margin-bottom: 1rem;
+    margin-right: -3rem;
+}
+
+.main-image img {
+    width: 73%;
+}
+
+.blog-button {
+    margin-top: 1.2rem;
+}
+
+
+.lat1icons {
+    display: flex;
+    flex-wrap: wrap;
+}
+/* This is the end of blog section*/
+
+
+
+
+/* This is is latest blog section */
+
+.blog-latest h3 {
+    font-size: 1.6rem;
+    margin-left: 0.8rem;
+}
+
+.latest-1,
+.latest-2 {
+    margin: 0.5rem;
+}
+
+.lat1icons {
+    display: flex;
+    justify-content: space-between;
+    gap: 0.6rem;
+    padding: 0.8rem;
+}
+
+.lat-content {
+    background-color: #111a36;
+    padding: 0.8rem;
+    color: white;
+}
+
+.lat-content h1 {
+    font-size: 1.3rem;
+}
+
+.la-1-img {
+    width: 100%;
+}
+
+.lat-main-img img {
+    width: 100%;
+}
+
+#latest-btn {
+    padding: 0.3rem 0.8rem;
+    background-color: #0066ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* This is the end of is latest blog section*/
+
+
+/* This is resources section */
+.resources {
+    display: block;
+    padding: 0.8rem;
+    box-shadow: 3px 4px 6px gainsboro;
+    margin: 0.9rem;
+}
+
+.news-letter {
+    background-color: #0066ff;
+    padding: 0.8rem;
+    box-shadow: 6px 4px 6px gainsboro;
+}
+
+.news-letter h3 {
+    font-size: 1.3rem;
+}
+
+.news-letter p {
+    font-size: 0.8rem;
+}
+
+.news-letter input {
+    padding: 0.3rem 1rem;
+    border: none;
+    border-radius: 3px;
+}
+
+.news-letter input::placeholder {
+    color: black;
+}
+
+.news-letter input:focus {
+    border-color: #0066ff;
+    outline: none;
+}
+
+.news-letter button {
+    padding: 0.4rem 1rem;
+    border: none;
+    margin-top: 0.8rem;
+}
+
+/* This is the end of blog-latest section*/
+
+
+
+
+}
+/* This is the end of tablet screen media*/
+
+
+
+
+
+
+/* This is laptop screen media */
+@media (min-width: 1024px) {
+    body{
+    /*background-color: green;
+        /**/
+    }
+
+
+/* This is hero section */
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0.8rem;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+
+.hero-content p {
+    font-size: 1rem;
+    text-align: center;
+}
+
+.hero-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.3rem 0.8rem;
+    align-items: center;
+    margin: 0.8rem;
+    width: 50%;
+    border: 0.5px solid rgb(255, 255, 255, 0.09);
+    border-radius: 15px;
+}
+
+.button-category {
+    display: flex;
+    align-items: center;
+    align-self: center;
+}
+
+/* This is the end of hero section*/
+
+
+/* This is blog section */
+.blog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+.blog-content {
+    padding: 1.3rem;
+    margin-left: -5rem;
+    background-color: #111a36;
+}
+
+.lat1icons {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.blog-content h1 {
+    font-size: 1.6rem;
+    font-family: poppins;
+}
+
+.blog p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.blog-details {
+    border-bottom: 1px solid rgb(0, 102, 255, 0.2);
+}
+
+.blog-media {
+    margin-bottom: 1rem;
+    margin-right: -3rem;
+}
+
+.main-image img {
+    width: 70%;
+}
+
+.blog-button {
+    margin-top: 2rem;
+}
+
+/* This is the end of blog section*/
+
+
+
+
+/* This is blog-latest section */
+.latest-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+.gridcontainer {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 1rem;
+}
+
+.resources {
+    display: block;
+    padding: 0.8rem;
+    box-shadow: 3px 4px 6px gainsboro;
+    margin: 0.9rem;
+}
+
+.resources h2 {
+    font-size: 1.2rem;
+}
+
+.pop1 h3 {
+    font-size: 0.9rem;
+}
+
+.categories {
+    padding: 0.8rem;
+    margin-top: -1rem;
+}
+
+.categories strong {
+    font-size: 0.8rem
+}
+
+.news-letter {
+    background-color: #0066ff;
+    padding: 0.8rem;
+    box-shadow: 6px 4px 6px gainsboro;
+}
+
+.news-letter h3 {
+    font-size: 1.3rem;
+}
+
+.news-letter p {
+    font-size: 0.7rem;
+}
+
+.news-letter input {
+    padding: 0.3rem 1rem;
+    border: none;
+    border-radius: 3px;
+}
+
+.news-letter input::placeholder {
+    color: black;
+}
+
+.news-letter input:focus {
+    border-color: #0066ff;
+    outline: none;
+}
+
+.news-letter button {
+    padding: 0.4rem 1rem;
+    border: none;
+    margin-top: 0.8rem;
+}
+
+/* This is the end of blog-latest section*/
+
+
+
+
+
+
+
+
+
+
+
+
+}
+/* This is the end of laptop screen media*/
+
+
+
+
+
+/* This is large screen media */
+@media (min-width: 1280px) {
+
+    body{
+    /*background-color: pink;
+        /**/
+    }
+
+/* This is hero section */
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0.8rem;
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+
+.hero-content p {
+    font-size: 1.1rem;
+}
+
+.hero-cont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 0.3rem 0.8rem;
+    align-items: center;
+    margin: 0.8rem;
+    width: 50%;
+    border: 0.5px solid rgb(255, 255, 255, 0.09);
+    border-radius: 15px;
+}
+
+.button-category {
+    display: flex;
+    align-items: center;
+    align-self: center;
+}
+/* This is the end of hero section*/
+
+
+
+/* This is blog section */
+.blog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+
+
+.blog-content {
+    padding: 1.3rem;
+    margin-left: -5rem;
+    background-color: #111a36;
+}
+
+
+.blog-content h1 {
+    font-size: 2rem;
+    font-family: poppins;
+    padding: 1rem;
+    padding-left: 0;
+}
+
+.blog p {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+.blog-details {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: 80%;
+    margin: 1rem;
+    border-bottom: 1px solid rgb(0, 102, 255, 0.2);
+}
+
+.blog-media {
+    margin-bottom: 1rem;
+    margin-right: -3rem;
+}
+
+.main-image img {
+    width: 70%;
+}
+
+.blog-button {
+    margin-top: 2rem;
+}
+/* This is the end of blog section*/
+
+
+/* This is blog-latest section */
+.latest-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+}
+    .gridcontainer {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        gap: 1rem;
+    }
+
+    .resources {
+        display: block;
+        padding: 0.8rem;
+        box-shadow:  3px 4px 6px gainsboro;
+        margin: 0.9rem;
+    }
+
+    .categories {
+        padding: 0.8rem;
+    }
+
+    .news-letter {
+        background-color: #0066ff;
+        padding: 0.8rem;
+        box-shadow:  6px 4px 6px gainsboro;
+    }
+
+    .news-letter h3 {
+        font-size: 1.3rem;
+    }
+
+    .news-letter p {
+        font-size: 0.8rem;
+    }
+
+    .news-letter input {
+        padding: 0.3rem 1rem;
+        border: none;
+        border-radius: 3px;
+    }
+
+    .news-letter input::placeholder {
+        color: black;
+    }
+
+    .news-letter input:focus {
+    border-color: #0066ff;
+    outline: none;
+    }
+
+    .news-letter button {
+        padding: 0.4rem 1rem;
+        border: none;
+        margin-top: 0.8rem;
+    }
+
+/* This is the end of blog-latest section*/
+
+
+
+}
+/* This is the end of large screen media*/

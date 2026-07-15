@@ -1,0 +1,401 @@
+/* base.css - Professional Responsive Styles */
+/* Do not change the content, only enhance responsiveness and add navbar toggle */
+
+
+
+body {
+    padding: 0;
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    background-color: #ffffff;
+}
+
+/* ================= NAVBAR CONTAINER ================= */
+.navsection {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0f172a;
+    color: white;
+    border-bottom: 1.5px solid #0066ff;
+    padding: 0.75rem 2rem;
+    position: relative;
+    z-index: 100;
+    transition: box-shadow 0.3s ease;
+}
+
+/* Menu Toggle Button (Hamburger) - Hidden on desktop */
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0.5rem;
+    z-index: 101;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 25px;
+    height: 3px;
+    background-color: white;
+    margin: 5px 0;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+/* Logo */
+.logo {
+    flex-shrink: 0;
+}
+
+.logo h2 {
+    color: #0066ff;
+    font-size: 1.4rem;
+}
+
+.logo small {
+    color: rgb(163, 163, 163);
+    font-size: 0.7rem;
+    font-family: system-ui;
+}
+
+.divider {
+    display: inline-block;
+    width: 1px;
+    height: 0.7em;
+    background-color: #0066ff;
+    margin: 0 10px;
+    vertical-align: middle;
+    opacity: 0.4;
+}
+
+/* Navigation Menu */
+nav {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    transition: color 0.2s ease;
+    font-size: 1rem;
+}
+
+li a:hover {
+    color: #0066ff;
+}
+
+/* Nav CTA Button */
+.navcta {
+    flex-shrink: 0;
+}
+
+.navcta .navcta-btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    border: none;
+    background-color: #0066ff;
+    color: white;
+    box-shadow: 0 0 10px rgba(0, 102, 255, 0.3);
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.navcta .navcta-btn:hover {
+    background-color: #0052cc;
+    transform: translateY(-1px);
+    box-shadow: 0 0 15px rgba(0, 102, 255, 0.5);
+}
+
+/* ================= RESPONSIVE: TABLET & MOBILE ================= */
+@media (max-width: 768px) {
+    .navsection {
+        padding: 0.75rem 1.5rem;
+        flex-wrap: wrap;
+    }
+
+    /* Show hamburger button */
+    .menu-toggle {
+        display: block;
+        order: 3;
+    }
+
+    /* Adjust logo and CTA order */
+    .logo {
+        order: 1;
+    }
+
+    .navcta {
+        order: 2;
+        margin-right: 0.5rem;
+    }
+
+    /* Hidden menu by default */
+    nav {
+        display: none;
+        width: 100%;
+        order: 4;
+        justify-content: flex-start;
+        margin-top: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 1rem;
+    }
+
+    /* Active menu - show when toggled */
+    nav.active {
+        display: block;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+        width: 100%;
+    }
+
+    nav ul li {
+        width: 100%;
+    }
+
+    nav ul li a {
+        display: block;
+        padding: 0.5rem 0;
+    }
+
+    /* Animation for hamburger to X */
+    .menu-toggle.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 6px);
+    }
+
+    .menu-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(5px, -6px);
+    }
+}
+
+/* Small screens (below 480px) */
+@media (max-width: 480px) {
+    .navsection {
+        padding: 0.75rem 1rem;
+    }
+
+    .logo h2 {
+        font-size: 1rem;
+    }
+
+    .divider {
+        margin: 0 5px;
+    }
+
+    .navcta .navcta-btn {
+        padding: 0.4rem 0.8rem;
+        font-size: 0.8rem;
+    }
+
+    .menu-toggle span {
+        width: 20px;
+        height: 2px;
+        margin: 4px 0;
+    }
+}
+
+/* ================= MAIN CONTENT WRAPPER ================= */
+.main-cont {
+    min-height: calc(100vh - 200px);
+    transition: margin-top 0.3s ease;
+}
+
+/* Prevent body scroll when mobile menu is open */
+body.menu-open {
+    overflow: hidden;
+}
+
+/* ================= FOOTER SECTION (Enhanced but content unchanged) ================= */
+.footer {
+    background-color: #0f172a;
+    color: white;
+    padding: 3rem 2rem;
+    margin-top: auto;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, 0.1);
+    margin: 1rem 0;
+}
+
+.footer-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 2rem;
+}
+
+.brand p {
+    margin: 1rem 0;
+    color: #94a3b8;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.brand-icons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.brand-icons span {
+    color: #94a3b8;
+    transition: color 0.2s ease;
+    cursor: default;
+}
+
+.brand-icons span:hover {
+    color: #0066ff;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+.footer-column h4 {
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #f1f5f9;
+}
+
+.footer-column a {
+    text-decoration: none;
+    color: #94a3b8;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-column button {
+    background-color: transparent;
+    border: 1px solid #0066ff;
+    color: #0066ff;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: fit-content;
+}
+
+.footer-column button:hover {
+    background-color: #0066ff;
+    color: white;
+}
+
+/* Footer responsive */
+@media (max-width: 768px) {
+    .footer {
+        padding: 2rem 1.5rem;
+    }
+
+    .footer-grid {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 550px) {
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .brand {
+        grid-column: span 2;
+    }
+}
+
+@media (max-width: 380px) {
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand {
+        grid-column: span 1;
+    }
+}
+
+/* ================= UTILITY & ACCESSIBILITY ================= */
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+/* Focus states for accessibility */
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid #0066ff;
+    outline-offset: 2px;
+}
+
+/* ================= ADDITIONAL PROFESSIONAL ENHANCEMENTS ================= */
+
+/* Smooth scrolling for the whole page */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better tap targets on mobile */
+@media (max-width: 768px) {
+
+    button,
+    a,
+    .navcta-btn,
+    .menu-toggle {
+        min-height: 44px;
+        min-width: 44px;
+    }
+
+    nav ul li a {
+        padding: 12px 0;
+    }
+}
+
+/* Loading state for images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Container for consistent content width */
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 1rem;
+    }
+}

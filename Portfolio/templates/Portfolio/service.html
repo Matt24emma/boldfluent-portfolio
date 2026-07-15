@@ -1,0 +1,124 @@
+{% extends "Portfolio/base.html" %}
+{% load static%}
+{% block title %}<title>Service</title>{% endblock %}
+{% block extra-css %}
+    <link rel="stylesheet" href="{% static 'css/service.css' %}">
+{% endblock %}
+
+<!-- this is service page section-->
+{% block service-page %}
+    
+
+<div class="service-hero">
+    <div class="hero">
+        <small>Our Expertise</small>
+        <h1>Services</h1>
+        <p>Strategic websites built for revenue, not decoration.</p>
+    </div>
+</div>
+
+<div class="product">
+
+    <div class="product1">
+        <span id="prss" class="material-symbols-outlined">target</span>
+        <h2>Conversion-Focused Landing Pages</h2>
+        <p>High-performance landing pages engineered to turn clicks into customers. We combine psychology with precision UI to
+        maximize your marketing ROI.</p>
+        <p><strong>Typical Use Cases</strong></p>
+        <div class="pro">
+            <p>Product Launches</p>
+            <p>Paid Ads</p>
+            <p>Lead Magnets</p>
+        </div>
+        <button>Learn More<span class="material-symbols-outlined">east</span></button>
+    </div>
+
+
+    <div class="product1">
+        <span id="prss" class="material-symbols-outlined">bar_chart</span>
+        <h2>Full Website Audits & Strategy</h2>
+        <p>Deep-dive analysis into your current performance. We identify leaks in your funnel and provide a prioritized technical
+        roadmap for growth.</p>
+        <p><strong>Typical Use Cases</strong></p>
+        <div class="pro">
+            <p>Conversion Recovery</p>
+            <p>Pre-launch Checks</p>
+            <p>Enterprise Assessments</p>
+        </div>
+        <button>Learn More<span class="material-symbols-outlined">east</span></button>
+    </div>
+
+
+    <div class="product1">
+        <span id="prss" class="material-symbols-outlined">box</span>
+        <h2>Strategic Website Design</h2>
+        <p>End-to-end digital experiences that align with your business goals. We focus on clarity, narrative flow, and seamless
+        funnel integration.</p>
+        <p><strong>Typical Use Cases</strong></p>
+        <div class="pro">
+            <p>Full Site Redesigns</p>
+            <p>Brand Positioning</p>
+            <p>SEO Architecture</p>
+        </div>
+        <button>Learn More<span class="material-symbols-outlined">east</span></button>
+    </div>
+
+</div>
+
+
+<div class="service-roadmap">
+    <div class="service-header">
+        <h2>The Roadmap to Revenue</h2>
+        <p>A streamlined approach designed to get your project from concept to conversion with zero friction.</p>
+    </div>
+
+    <div class="service-container">
+        <div class="serv1">
+        <div class="serv1-icons"><span class="material-symbols-outlined">search</span><h2>Discover</h2></div>
+        <p>We dive deep into your brand, audience, and market landscape to find opportunities.</p>
+    </div>
+
+    <div class="serv1">
+        <div class="serv1-icons"><span class="material-symbols-outlined">stylus_fountain_pen</span><h2>Strategy</h2></div>
+        <p>Crafting the narrative, sitemap, and conversion paths that drive measurable results.</p>
+    </div>
+
+    
+
+        <div class="serv1">
+            <div class="serv1-icons"><span class="material-symbols-outlined">code_xml</span><h2>Build</h2></div>
+            <p>Precision engineering using modern stacks for speed, reliability, and pixel-perfect UI.</p>
+        </div>
+    
+        <div class="serv1">
+            <div class="serv1-icons"><span class="material-symbols-outlined">trending_up</span><h2>Optimize</h2></div>
+            <p>Post-launch testing and data-driven refinements to ensure peak performance.</p>
+        </div>
+    </div>
+
+</div>
+
+<div class="service-cta">
+    <div class="cta-container">
+        <div class="content">
+            <h1>Flexible engagement: Project, Retainer, or Revenue Share</h1>
+            <p>Whether you need a one-off transformation or an ongoing growth
+                partner, we have a structure that fits your scale.</p>
+        </div>
+        
+        <div class="cta">
+            <button>See Pricing</button>
+            <p><span class="material-symbols-outlined">trending_up</span></p>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
+
+
+
+
+
+
+
+<!-- this is the end of service page section-->

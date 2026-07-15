@@ -1,0 +1,142 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}BoldFluent Analytics Dashboard{% endblock %}</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+    <div class="dashboard-wrapper">
+        <!-- Sidebar -->
+        <aside class="sidebar {% if request.COOKIES.sidebar_collapsed == 'true' %}collapsed{% endif %}">
+            <div class="sidebar-header">
+                <div class="logo">
+                    <span class="material-symbols-outlined">insights</span>
+                    {% if request.COOKIES.sidebar_collapsed != 'true' %}
+                    <h2>BoldFluent<span>Analytics</span></h2>
+                    {% endif %}
+                </div>
+                <button class="sidebar-toggle" id="sidebarToggle">
+                    <span class="material-symbols-outlined">chevron_left</span>
+                </button>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="{% url 'portfolio:dashboard_analytics' %}"
+                    class="nav-item {% if request.resolver_match.url_name == 'dashboard_analytics' %}active{% endif %}">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    {% if request.COOKIES.sidebar_collapsed != 'true' %}
+                    <span>Analytics</span>
+                    {% endif %}
+                </a>
+                <a href="{% url 'portfolio:dashboard_blogs' %}"
+                    class="nav-item {% if 'blogs' in request.resolver_match.url_name %}active{% endif %}">
+                    <span class="material-symbols-outlined">article</span>
+                    {% if request.COOKIES.sidebar_collapsed != 'true' %}
+                    <span>Blog Posts</span>
+                    {% endif %}
+                </a>
+                <a href="{% url 'portfolio:conversions_list' %}"
+                    class="nav-item {% if 'conversions' in request.resolver_match.url_name %}active{% endif %}">
+                    <span class="material-symbols-outlined">conversion_path</span>
+                    {% if request.COOKIES.sidebar_collapsed != 'true' %}
+                    <span>Conversions</span>
+                    {% endif %}
+                </a>
+                <a href="{% url 'portfolio:visitors_list' %}"
+                    class="nav-item {% if 'visitors' in request.resolver_match.url_name %}active{% endif %}">
+                    <span class="material-symbols-outlined">group</span>
+                    {% if request.COOKIES.sidebar_collapsed != 'true' %}
+                    <span>Visitors</span>
+                    {% endif %}
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="{% url 'portfolio:home' %}" class="nav-item">
+                    <span class="material-symbols-outlined">public</span>
+                    {% if request.COOKIES.sidebar_collapsed != 'true' %}
+                    <span>Visit Site</span>
+                    {% endif %}
+                </a>
+                <a href="{% url 'portfolio:dashboard_logout' %}" class="nav-item">
+                    <span class="material-symbols-outlined">logout</span>
+                    {% if request.COOKIES.sidebar_collapsed != 'true' %}
+                    <span>Logout</span>
+                    {% endif %}
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Header -->
+            <header class="dashboard-header">
+                <div class="header-left">
+                    <button class="mobile-menu-btn" id="mobileMenuBtn">
+                        <span class="material-symbols-outlined">menu</span>
+                    </button>
+                    <div class="page-title">
+                        <h1>{% block page_title %}Dashboard{% endblock %}</h1>
+                        <p>{% block page_subtitle %}Welcome back, {{ request.user.first_name|default:request.user.email
+                            }}{% endblock %}</p>
+                    </div>
+                </div>
+
+                <div class="header-right">
+                    <div class="user-menu">
+                        <div class="user-avatar">
+                            <span class="material-symbols-outlined">person</span>
+                        </div>
+                        <div class="user-info">
+                            <strong>{{ request.user.first_name|default:request.user.email }}</strong>
+                            <small>{{ request.user.get_user_type_display }}</small>
+                        </div>
+                        <div class="dropdown-menu">
+                            <a href="{% url 'portfolio:change_password' %}">
+                                <span class="material-symbols-outlined">lock</span>
+                                Change Password
+                            </a>
+                            <a href="{% url 'portfolio:dashboard_logout' %}">
+                                <span class="material-symbols-outlined">logout</span>
+                                Logout
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Flash Messages -->
+            {% if messages %}
+            <div class="messages-container">
+                {% for message in messages %}
+                <div class="alert alert-{{ message.tags }}">
+                    {{ message }}
+                    <button class="alert-close">&times;</button>
+                </div>
+                {% endfor %}
+            </div>
+            {% endif %}
+
+            <!-- Content -->
+            <div class="dashboard-content">
+                {% block content %}{% endblock %}
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2"></script>
+    <script src="{% static 'js/dashboard.js' %}"></script>
+    {% block extra_js %}{% endblock %}
+</body>
+
+</html>

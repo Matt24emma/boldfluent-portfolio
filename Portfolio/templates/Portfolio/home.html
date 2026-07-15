@@ -1,0 +1,784 @@
+
+{% extends "Portfolio/base.html" %}
+{% load static %}
+{% block title %} <title>Home</title> {% endblock %}
+{% block extra-css %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+
+
+
+
+
+<!--............................................................this is block content ..................................-->
+{% block content %}
+    <div class="container">
+
+
+        <div class="header">
+            <div class="intro">
+                <h2><span>Emmanuel Matthew</span><small>· BoldFluent Network</small></h2>
+            </div>
+            <h1>Revenue-Focused <br> <span>Web Developer</span></h1>
+        
+            <p>I build high-converting landing pages and websites <br>
+                that turn visitors into paying customers — not just traffic.</p>
+            <p><small>// Clear positioning. Strategic structure. Conversion-driven execution.</small></p> <br><br>
+        
+            <div class="button-container">
+                <a class="btn1" href="{% url 'portfolio:conversion' %}">Let's Build to Convert</a>
+                <button class="btn2">View Case Studies</button>
+            </div>
+
+            <hr>
+
+            
+        
+            {% block content2 %}
+            <div class="content2">
+                <div class="stats">
+                    <h2>50+ <br><small>Projects</small></h2>
+                    <h2>98% <br><small>Satisfaction</small></h2>
+                    <h2>4.9 <span class="material-symbols-outlined">star_rate</span> <br><small>Average Rate</small></h2>
+                </div>
+            </div>
+            {% endblock %}
+        </div>
+        
+        <div class="heroimg">
+            {% block content3 %}
+
+            <div class="hero">
+                <div class="circle"></div>
+                <div class="hero-content"><span>main.ts <small>&lt;/&gt;</small></span></div>
+            </div>
+
+            <div class="nav-img">
+                <small>> boldfluent-network init</small>
+                <p>Building revenue engine...</p>
+    
+                <!--Progress bar-->
+                <div class="progress1-container">
+                    <div class="progressbar1">
+                        <div class="progress1"></div>
+                    </div>
+                    <p>strategy</p>
+                </div>
+
+                <div class="progress2-container">
+                    <div class="progressbar2">
+                        <div class="progress2"></div>
+                    </div>
+                    <p>conversion</p>
+                </div>
+
+                <div class="progress3-container">
+                    <div class="progressbar3">
+                        <div class="progress3"></div>
+                    </div>
+                    <p>Revenue</p>
+                </div>
+                <!--end of Progress bar-->
+
+                <p>// Real-time conversion tracking enabled.</p>
+                <p>// Optimizing user journey for 32.5% increase...</p>
+
+                <div class="material1">
+                    <span class="material-symbols-outlined">
+                        trending_up
+                    </span>
+                </div>
+            </div>
+            {% endblock %}
+        </div>
+
+
+    </div>
+
+{% endblock %}
+<!--...................Block Contents ends here................this is block content ...................-->
+
+<!------------------------------------------This is Problem-section  block for (home.html)----------------------------------------->
+{% block problem-section %}
+    <section>
+        <div class="problem-section"><!--(p-s)-->
+
+            <div class="ps-hero-text">
+                <span>[ THE PROBLEM ]</span>
+                <h1>Most small businesses don't have a</h1>
+                <h1>traffic problem.</h1>
+                <h3>They have a <span style="color: #0066ff;">clarity problem.</span></h3>
+            </div><!--end of ps-hero-text-->
+
+            <!--this (problem-section) content container-->
+            <div class="ps-content-container">
+
+
+                <!------------------This is (ps-content) div------------------------------->
+                <div class="ps-content">
+                    <p>
+                        Your visitors land on your site and immediately ask
+                        three questions: "What is this?", "Is this for me?", and "What do I
+                        do next?". If your website doesn't answer these in under 5 seconds, they leave. <br> <br>
+                    
+                        Traffic is easy to buy. Strategy is hard to build. I bridge that gap
+                        by focusing on the psychology of conversion before
+                        writing a single line of code.
+                    </p>
+                    <div class="content-testimonial">
+                        <h2><span class="material-symbols-outlined">send</span></h2>
+                        <p>
+                            "I was spending $2,000/mo on ads, but my bounce rate was 85%.
+                            Emmanuel showed me that my message wasn't clear—not my
+                            ads."
+                        </p>
+                    </div> <!--end of (content-testimonial)-->
+                </div><!--end of ps-conten-->
+                <!------------------This is (ps-content) div------------------------------->
+
+                <div class="ps-analytics">
+
+                    <h2><span class="material-symbols-outlined">
+                        trending_down
+                    </span></h2>
+
+
+                    <div class="ps-circle">
+                        <h1><strong>85%</strong></h1>
+                        <h2><small>Bounce Rate</small></h2>
+                    </div>
+
+                    <h2><strong>The "Leaky Bucket" Effect</strong></h2>
+                    <p>Sending traffic to an unclear website is like <br> pouring water into a bucket full of holes.</p>
+
+                </div><!--end of (ps-analytics)-->
+                
+            </div><!--end of (ps-content-container)-->
+            <!--end of (problem-section) content container-->
+            
+        </div> <!--end of problem-section (p-s)-->
+        
+    </section>
+{% endblock %}
+<!------------------------------------------This is Problem-section  block for (home.html)----------------------------------------->
+
+
+
+<!-- this is the problem we solve section-->
+{% block problem-solved %}
+    
+<!-- this is problem-solved (pss) container-->
+<div class="pss-container">
+
+    
+
+  <!-- this is pss ux design code-->
+<div class="pss-ux">
+
+    <!-- this is pss-ux header-->
+    <div class="pss-header">
+        <div class="pss-circle"></div>
+        <div class="pss-circle-content">
+            <p><small>ANNOTATED WIREFRAME v1.2</small></p>
+        </div>
+    </div>
+    <!-- this is the end of pss-ux header-->
+
+
+    <!-- this is pss layout -->
+    <div class="layout1">
+        <h1></h1>
+    </div>
+
+    <div class="layout2">
+        <div class="layout2-content">
+            <p style="color: #0066ff;"><small><strong>Value Proposition Area</strong></small></p>
+        </div>
+        <div class="layout2-content2">
+            <p><small>Strategic hook goes here.</small></p>
+        </div>
+    </div>
+    <!-- this is the end of pss layout -->
+
+    <!-- this is pss block container-->
+    <div class="pss-box-container">
+        <div class="container1">
+            <p></p>
+        </div>
+        <div class="container2">
+            <p></p>
+        </div>
+        <div class="container3">
+            <p></p>
+        </div>
+    </div>
+    <!-- this is the end of pss block container-->
+
+    <!-- this is pss cta-->
+    <div class="call-to-action">
+        <button><strong>CONVERSION POINT</strong></button>
+    </div>
+    <!-- this is the end of pss cta-->
+
+    <!-- this is pss strategic layout-->
+    <div class="final-layout">
+        <div class="pss-layouts">
+            <p style="display: flex; justify-content: center; align-items: center; margin: 0;"><span
+                    class="material-symbols-outlined">bolt</span> <small><strong>Strategic Layout</strong></small></p>
+        </div>
+    </div>
+    <!-- this is the end of pss strategic layout-->
+
+</div>
+  <!-- this is the end of pss ux design code-->
+
+   
+    
+
+
+    <div class="pss-content">
+        <span style="color: #0066ff;"><small><strong>[ MY PHILOSOPHY ]</strong></small></span>
+        <h1 class="pss-hero">I don't just write code. <br> <span style="color: #0066ff;">I design pathways.</span></h1>
+        <p class="content1">Every pixel and every line of code on your website should serve  exactly 
+            one purpose: moving the visitor one step closer to becoming a customer.</p>
+        <div class="question">
+            <h4 style="text-align: center; margin-left: -1.4rem;"><strong>"What does this help the visitor understand, feel, or decide?"</strong></h4>
+        </div>
+        <p class="questionp">
+            If we can't answer that question for a specific section, we remove it. 
+            A website shouldn't be a portfolio of your features; it should be 
+            a guided journey through your visitor's own success.
+        </p>
+    </div>
+
+
+</div>
+<!-- this is the end of problem-solved (pss) container-->
+{% endblock %}
+<!-- this is the end of the problem we solve section-->
+
+
+
+<!-- this is what-we-do-->
+{% block Questions %}
+    <div class="questions-header">
+        <div class="quest">
+            <span>[ WHAT I DO ]</span>
+        </div>
+        
+        <div class="Quest-1">
+            <h1>Tools for Growth</h1>
+            <p>A holistic approach to web development that prioritizes the bottom line over vanity metrics.</p>
+        </div>
+    </div>
+
+    
+
+    <!-- this is question-content-container-->
+    <div class="content-container">
+
+
+        <!-- this is question-content-1-->
+    <div class="question-content1">
+        <span style="color: #0066ff;" class="material-symbols-outlined">chart_data</span>
+    <h2>Strategy & Positioning</h2>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Market & Competitor Analysis</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Unique Value Proposition Crafting</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Conversion Map Planning</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Content Architecture</p></div>
+
+    <div class="button">
+        <button>Learn More</button>
+        <span  class="material-symbols-outlined">chevron_right</span>
+    </div>
+    </div><!--end of question content 1-->
+    <!-- this is the end of question-content-1-->
+
+    
+    <!-- this is question-content 2-->
+    <div class="question-content2">
+        <span style="color: #0066ff;" class="material-symbols-outlined">inventory_2</span>
+    <h2>Conversion-Focused Design</h2>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>UX/UI Behavioral Design</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Mobile-First Responsiveness</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>A/B Ready Layouts</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Landing Page Optimization</p></div>
+
+    <div class="button">
+        <button>Learn More</button>
+        <span id="icon" class="material-symbols-outlined">chevron_right</span>
+    </div>
+    </div><!--end of question content 1-->
+    <!-- this is the end of question-content 2-->
+
+    <!-- this is question-content 3-->
+    <div class="question-content3">
+        <span style="color: #0066ff;" class="material-symbols-outlined">rocket_launch</span>
+    <h2>Implementation & Optimization</h2>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Custom React/TypeScript Dev</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Speed & Core Web Vitals</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Analytics & Event Tracking</p></div>
+    <div class="list"><span class="material-symbols-outlined">check_circle</span> <p>Continuous Performance Audits</p></div>
+
+    <div class="button">
+        <button>Learn More</button>
+        <span id="icon" class="material-symbols-outlined">chevron_right</span>
+    </div>
+    </div><!--end of question content 1-->
+    <!-- this is the end of question-content 3-->
+
+    </div>
+    <!-- this is the end of question-content-container-->
+
+{% endblock %}
+<!-- this is the end of what-we-do-->
+
+
+<!-- this is proof section-->
+{% block proof-section %}
+    
+    <div class="proof-holder">
+
+        <div class="proof-header">
+        <span>[ PROOF ]</span>
+        <h1>Selected Case Studies</h1>
+    </div>
+
+    <div class="proof-grid-container">
+        
+        <div class="proof-content">
+            <small>Selected Case Studies</small>
+            <h2>FinTech Solutions Inc.</h2>
+            <p>Redesign of their core B2B landing page to improve lead quality and decrease cost-per-acquisition for their SaaS
+            platform.</p>
+        </div><!--proof-content end-->
+
+        <div class="proof-analytics">
+        <div class="task-container">
+        <div class="res"><div class="task1"><h1>+$12k/mo</h1></div><div class="goal">New Leads</div></div>    
+        <div class="res"><div class="task1"><h1>8.4%</h1></div><div class="goal">Conv. Rate</div></div>
+        <div class="res"><div class="task1"><h1>0.8s</h1></div><div class="goal">Page Speed</div></div>
+        </div>   
+            <button>View Impact</button>
+        </div><!--result container end-->
+        </div><!--proof analytics end-->
+
+    </div><!--proof-grid-analytics-->
+
+    <!-- this is proof 2-->
+    <div class="proof-grid-container">
+        
+        <div class="proof-content">
+            <small>Selected Case Studies</small>
+            <h2>Nexus Education Group</h2>
+            <p>Developing a custom registration funnel for international student recruitment, focusing on trust signals and clarity.</p>
+        </div><!--proof-content end-->
+
+        <div class="proof-analytics">
+            <div class="task-container">
+        <div class="res"><div class="task1"><h1>2.4k</h1></div><div class="goal">New Leads</div></div>    
+        <div class="res"><div class="task1"><h1>-42%</h1></div><div class="goal">Drop-off</div></div>
+        <div class="res"><div class="task1"><h1>4.8x</h1></div><div class="goal">visitors</div></div>
+        </div>   
+            <button>View Impact</button>
+        </div><!--result container end-->
+        </div><!--proof analytics end-->
+
+    </div><!--proof-grid-analytics-->
+    <!-- this is the end of proof 2-->
+
+
+    <!-- this is proof 3-->
+    <div class="proof-grid-container">
+        
+        <div class="proof-content">
+            <small>Selected Case Studies</small>
+            <h2>Velocity Digital Agency</h2>
+            <p>Internal tool development and client-facing dashboards optimized for high-volume data visualization and user retention.</p>
+        </div><!--proof-content end-->
+
+        <div class="proof-analytics">
+        <div class="task-container">
+        <div class="res"><div class="task1"><h1>+210%</h1></div><div class="goal">User Growth</div></div>    
+        <div class="res"><div class="task1"><h1>12min</h1></div><div class="goal">AVG Session</div></div>
+        <div class="res"><div class="task1"><h1>9.2</h1></div><div class="goal">Effort Score</div></div>
+        </div>    
+            <button>View Impact</button>
+        </div><!--result container end-->
+        </div><!--proof analytics end-->
+
+        <div class="all-studies">
+            <button>View All Case Studies</button>
+        </div><br>
+    </div><!--proof-grid-analytics-->
+    <!-- this is the end of proof 3-->
+
+
+    </div><!--end of proof holder-->
+{% endblock %}
+<!-- this is the end of proof section-->
+
+
+
+
+<!-- this is how i work section-->
+{% block strategy %}
+    
+    <div class="point-header">
+        <span style="color: #0066ff;">[ HOW I WORK ]</span>
+        <h1>A Repeatable Process for ROI</h1>
+
+    </div>
+    <!-- this is points container-->
+    <div class="points-container">
+
+        <!-- this is point 1-->
+    <div class="point1-container">
+        <div class="point1">
+        <div class="con">
+        <div class="badge">01</div>
+        <div class="point1-circle"><span class="material-symbols-outlined">search</span></div>
+        </div>
+        <h3>Discover</h3>
+        <p class="pt">Audit existing assets, define KPIs, and deeply understand your target customer's pain.</p>
+    </div>
+    </div>
+    <!-- this is the end of point 1-->
+
+    <!-- this is point 2-->
+    <div class="point1-container">
+        <div class="point1">
+        <div class="con">
+        <div class="badge">02</div>
+        <div class="point1-circle"><span class="material-symbols-outlined">bar_chart_4_bars</span></div>
+        </div>
+        <h3>Strategy</h3>
+        <p class="pt">Crafting the messaging framework and wireframe pathways that lead to action.</p>
+    </div>
+    </div>
+    <!-- this is the end of point 2-->
+
+    <!-- this is point 3-->
+    <div class="point1-container">
+        <div class="point1">
+        <div class="con">
+        <div class="badge">03</div>
+        <div class="point1-circle"><span class="material-symbols-outlined">code_off</span></div>
+        </div>
+        <h3>Build</h3>
+        <p class="pt">High-performance development with a focus on speed, accessibility, and conversion tags.</p>
+    </div>
+    </div>
+    <!-- this is the end of point 3-->
+
+    <!-- this is point4-->
+    <div class="point1-container">
+        <div class="point1">
+            <div class="con">
+                <div class="badge">03</div>
+                <div class="point1-circle"><span class="material-symbols-outlined">trending_up</span></div>
+            </div>
+            <h3>Optimize</h3>
+            <p class="pt">Post-launch analysis, heatmapping, and iterative refinements based on real user data.</p>
+        </div>
+    </div>
+    <!-- this is the end of point4-->
+
+    </div>
+    <!-- this is the end of points container-->
+
+{% endblock %}
+<!-- this is the end of how i work section-->
+
+
+<!-- this is engagement section-->
+{% block engagement %}
+<div class="engagement-container">
+
+<div class="eng-header">
+    <span>[ ENGAGEMENT MODELS ]</span>
+    <div class="nga" style="text-align: center; line-height: 1.2;">
+        <h1>Flexible Partnership Options</h1>
+        <p>No cookie-cutter packages. I offer engagement models tailored to your business stage and revenue goals.</p>
+    </div>
+
+</div>
+<!-- this is engagement (eng) container-->
+<div class="engcontainer">
+
+    <!-- this is this is engagement 1-->
+    <div class="eng1">
+        <div class="eng-pt">
+            <h2>Project Based</h2>
+            <p>Discrete</p>
+        </div>
+        <p>Best for specific landing pages, site migrations, or targeted conversion overhauls with clear deliverables and
+            timelines.</p>
+        <button>Get Quote</button>
+    </div>
+    <!-- this is the end of this is engagement 1-->
+    
+    <!-- this is engagement1-->
+    <div id="eng" style="background-color: rgb(172, 239, 243, 0.3);" class="eng1">
+        <div class="eng-pt">
+            <h2>Retainer</h2>
+            <p style=" color: #0066ff;">Scalable</p>
+        </div>
+        <p>Ideal for growing businesses that need continuous optimization, new feature builds, and ongoing strategic support.</p>
+        <button style="background-color: #0066ff;">Get Quote</button>
+    </div>
+    <!-- this is the end of engagement1-->
+    
+    <!-- this is engagement 3 -->
+    <div class="eng1">
+        <div class="eng-pt">
+            <h2>Revenue Share</h2>
+            <p>High Alignment</p>
+        </div>
+        <p>A high-alignment model where my success is tied directly to the revenue increase generated by my work. Limited
+        availability.</p>
+        <button>Get Quote</button>
+    </div>
+    <!-- this is the end of engagement 3 -->
+
+</div>
+<!-- this is the end of engagement (eng) container-->
+
+</div>
+{% endblock %}
+<!-- this is the end of engagement section-->
+
+
+
+<!-- this is testimonial section-->
+{% block testimonial  %}
+    <div class="test-header">
+        <div class="testi-head">
+            <span style="color: #0066ff;">[ KIND WORDS ]</span>
+            <h1>What Clients Say</h1>
+        </div>
+        
+        <div class="test-icon">
+            <span class="material-symbols-outlined">chevron_backward</span>
+            <span class="material-symbols-outlined">chevron_forward</span>
+        </div>
+
+    </div>
+
+    <!-- this is flex holder-->
+    <div class="flex-holder">
+
+
+
+        <!-- this is flex container-->
+        <div class="money-flex">
+        
+            <!-- this is testimoney container-->
+            <!-- this is testimoney 1-->
+            <div class="moneycontainer">
+        
+                <div class="rate">
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <p>"The transformation of our site wasn't just visual. The way Emmanuel structured the content actually
+                        improved
+                        our
+                        sales
+                        team's closing rate because customers were pre-sold."</p>
+                </div>
+        
+                <div class="test-holder">
+                    <div class="image">
+                        <div class="img1"></div>
+                    </div>
+                    <div class="test-person">
+                        <h2>Sarah Jenkins</h2>
+                        <p>CEO, CloudScale</p>
+                    </div>
+                    <div class="test-goal">
+                        <h2>+180%</h2>
+                        <p>Revenue Impact</p>
+                    </div>
+                </div>
+        
+            </div>
+            <!-- this is the end of testimoney 1-->
+            <!-- this is the end of testimoney container-->
+        
+        
+        
+            <!-- this is testimoney 2-->
+            <div class="moneycontainer">
+        
+                <div class="rate">
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <p>"The transformation of our site wasn't just visual. The way Emmanuel structured the content actually
+                        improved
+                        our
+                        sales
+                        team's closing rate because customers were pre-sold."</p>
+                </div>
+        
+                <div class="test-holder">
+                    <div class="image">
+                        <div class="img1"></div>
+                    </div>
+                    <div class="test-person">
+                        <h2>Sarah Jenkins</h2>
+                        <p>CEO, CloudScale</p>
+                    </div>
+                    <div class="test-goal">
+                        <h2>+180%</h2>
+                        <p>Revenue Impact</p>
+                    </div>
+                </div>
+        
+            </div>
+            <!-- this is the end of testimoney 2-->
+        
+        
+            <!-- this is testimoney 3-->
+            <div class="moneycontainer">
+        
+                <div class="rate">
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <span class="material-symbols-outlined">star_rate</span>
+                    <p>"The transformation of our site wasn't just visual. The way Emmanuel structured the content actually
+                        improved
+                        our
+                        sales
+                        team's closing rate because customers were pre-sold."</p>
+                </div>
+        
+                <div class="test-holder">
+                    <div class="image">
+                        <div class="img1"></div>
+                    </div>
+                    <div class="test-person">
+                        <h2>Sarah Jenkins</h2>
+                        <p>CEO, CloudScale</p>
+                    </div>
+                    <div class="test-goal">
+                        <h2>+180%</h2>
+                        <p>Revenue Impact</p>
+                    </div>
+                </div>
+        
+            </div>
+            <!-- this is the end of testimoney 3-->
+        
+        </div>
+        <!-- this is the end of flex container-->
+
+    </div>
+    <!-- this is the end of flex holder-->
+
+{% endblock %}
+<!-- this is the end of testimonial section-->
+
+
+<!-- this is form section -->
+{% block form %}
+    
+<!-- this is form grid container-->
+    <div class="for-grid-container">
+
+
+        <div class="form-cont1">
+            <span style="color: #0066ff;">Let's Connect</span>
+            <h1>Ready to turn your website into a <span style="color: #0066ff;">revenue engine?</span></h1>
+            <p class="fff">Stop guessing. Let's build a strategic foundation that actually works for your business.</p>
+        
+            <!-- this is form contact-->
+            <div class="fo-contact">
+                <span style="color: #0066ff;" id="f-icon" class="material-symbols-outlined">mail</span>
+                <div class="for">
+                    <span style="display: block;"><small>Email Me</small></span>
+                    <p>hello@boldfluent.network</p>
+                </div>
+            </div>
+        
+            <div class="fo-contact">
+                <span id="f-icon" style="color: #0066ff;" class="material-symbols-outlined">call</span>
+                <div class="for">
+                    <span  style="display: block;"><small>Call Me</small></span>
+                    <p>hello@boldfluent.network</p>
+                </div>
+            </div>
+        
+            <div class="fo-contact">
+                <span id="f-icon" style="color: #0066ff;" class="material-symbols-outlined">mode_comment</span>
+                <div class="for">
+                    <span style="display: block;"><small>Office Hours</small></span>
+                    <p>Mon - Fri, 9am - 6pm EST</p>
+                </div>
+            </div>
+            <!-- this is the end of form contact-->
+        
+            <button>Schedule a 15-min call</button>
+        </div>
+        
+        <div class="for-cont2">
+            <form class="contact-form" method="post">
+                {% csrf_token %}
+            
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input id="full-name" type="text" placeholder="Emmanuel Matthew">
+                </div>
+            
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input id="email" type="email" placeholder="emma@gmail.com">
+                </div>
+            
+                <div class="form-group">
+                    <label for="website">Website URL</label>
+                    <input id="website" type="url" placeholder="https://yourwebsite.com">
+                </div>
+            
+                <div class="form-group">
+                    <label for="project">Project Brief</label>
+                    <textarea id="project"
+                        placeholder="Tell me about your revenue goals and any specific challenges you're facing..."></textarea>
+                </div>
+            
+                <button type="submit" class="form-btn">Submit Project Request</button>
+            </form>
+        </div>
+
+
+
+
+
+    </div>
+<!-- this is the end of form grid container-->
+
+{% endblock %}
+<!-- this is the end of form section -->
+ 
+
+
+<div class="platform">
+    <div class="bran">
+        <h2><span class="material-symbols-outlined">stat_0</span>Emmanuel Matthew</h2>
+        <p>Strategic web development focused on conversion,
+            clarity, and bottom-line growth.</p>
+        <div class="bran-icon">
+            <span class="material-symbols-outlined">language</span>
+            <span class="material-symbols-outlined">monitor</span>
+            <span class="material-symbols-outlined">business_center</span>
+        </div>
+    </div><!--end of bran-->
+</div>

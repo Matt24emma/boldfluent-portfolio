@@ -1,0 +1,398 @@
+body {
+    /*background-color: blue;
+    /**/
+    font-family: system-ui;
+}
+
+/* This is service-hero section */
+        .service-hero {
+            background-color: #0f172a;
+            color: white;
+            padding: 1rem;
+        }
+    
+        .service-hero small {
+            border: 1px solid rgb(0, 102, 255, 0.3);
+            padding: 0.4rem;
+            border-radius: 15px;
+            color: #0066ff;
+        }
+    
+    
+        .service-hero h1 {
+            font-size: 2.2rem;
+            font-family: poppins;
+        }
+    
+        .service-hero p {
+            font-size: 0.9rem;
+            margin-top: -1rem;
+        }
+/* This is the end of service-hero section*/
+
+
+
+/* This is product section */
+        .product1 {
+            padding: 0.8rem;
+            box-shadow:  3px 4px 6px gainsboro;
+            margin: 1rem;
+        }
+
+        #prss {
+            color: #0066ff;
+        }
+
+        .product1 p {
+            font-size: 0.8rem;
+        }
+
+        .pro {
+            display: flex;
+            gap: 0.9rem;
+        }
+
+        .pro p {
+            font-size: 0.8rem;
+
+        }
+
+        .product1 button {
+            padding: 0.3rem 0.8rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: #0066ff;
+            color: white;
+            border: none;
+            border-radius: 3px;
+        }
+
+
+
+
+
+
+        /* This is service roadmap */
+
+            .service-roadmap {
+                background-color: #0f172a;
+                color: white;
+                padding: 0.8rem;
+            }
+
+            .service-header {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                flex-direction: column;
+                padding-bottom: 0.5rem;
+            }
+            .service-header p {
+                margin-top: -0.4rem;
+                font-size: 0.8rem;
+                text-align: center;
+            }
+
+            .serv1 {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                padding: 0.4rem;
+                text-align: center;
+            }
+
+            .serv1-icons span {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            color: #0066ff;
+            background-color: #1c2b4e;
+            width: 35px;
+            height: 35px;
+            border-radius: 50%;
+            align-self: center;
+            }
+
+        .serv1-icons h2 {
+            margin-top: -0.09rem;
+            margin-bottom: -0.7rem;
+            font-size: 1rem;
+        }
+        
+
+        .serv1 p {
+            text-align: center;
+            font-size: 0.9rem;
+            color: rgb(236, 236, 236);
+        }
+
+        .service-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+        
+        /* This is the end of service roadmap*/
+
+
+        /* This is service-cta */
+            .service-cta {
+                color: white;
+                background-color: #0f172a;
+                padding: 0.8rem;
+                position: relative;
+                overflow: hidden;
+            }
+
+            .cta-container {
+                background-color: #001e4d;
+                padding: 1.3rem;
+                box-shadow:  3px 4px 8px rgb(0, 102, 255, 0.3);
+            }
+
+            .content h1 {
+                font-size: 1.4rem;
+                font-family: poppins;
+                text-align: center;
+            }
+
+            .content p {
+                font-size: 0.9rem;
+            }
+
+            .cta button {
+                padding: 1.2rem;
+                background-color: #0066ff;
+                border: none;
+                border-radius: 5px;
+                color: white;
+                box-shadow: 3px 4px 8px rgb(0, 102, 255, 0.7);
+                position: relative;
+            }
+
+            .cta p {
+                position: absolute;
+                left: 50%;
+                top: 45%;
+                color: #0066ff;
+                opacity: 0.06;
+            }
+
+            .cta p span {
+                font-size: 12rem;
+            }
+        /* This is the end of service-cta*/
+
+
+
+
+
+
+
+
+        
+/* This is the end of product section*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* This is small devices  */
+    @media (min-width: 480px) {
+
+        body {
+            /*background-color: yellow;
+            /**/
+        }
+
+
+    }
+/* This is the end of small devices */
+
+
+
+
+/* This is tablet screen sizes */
+    @media (min-width: 768px) {
+        body {
+            /*background-color: blue;
+            /**/
+        }
+
+        /* This is product section */
+            .product {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+        /* This is the end of product section*/
+
+        
+    }
+/* This is the end of tablet screen sizes*/
+
+
+
+
+
+
+
+
+/* This is laptop screen sizes */
+    @media (min-width: 1024px) {
+        body {
+            /*background-color: green;
+            /**/
+        }
+
+
+    /* This is product section */
+        .product {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        }
+    
+        /* This is the end of product section*/
+
+
+        .service-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+    }
+/* This is the end of laptop screen sizes*/
+
+
+
+
+
+
+
+
+
+/* This is large screen sizes */
+    @media (min-width: 1280px) {
+
+        body {
+            /*background-color: pink;
+            /**/
+        }
+
+    /* This is service-hero section */
+        .service-hero {
+            background-color: #0f172a;
+            color: white;
+            padding: 1rem;
+        }
+
+        .hero {
+            margin-left: 4rem;
+            padding: 0.5rem;
+        }
+    
+        .service-hero small {
+            border: 1px solid rgb(0, 102, 255, 0.3);
+            padding: 0.4rem;
+            border-radius: 15px;
+            color: #0066ff;
+        }
+    
+    
+        .service-hero h1 {
+            font-size: 3rem;
+            font-family: poppins;
+            margin-top: 0rem;
+        }
+    
+        .service-hero p {
+            font-size: 1rem;
+            margin-top: -1.6rem;
+        }
+    
+        /* This is the end of service-hero section*/
+
+        /* This is product section */
+            .product {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            }
+        /* This is the end of product section*/
+
+        .service-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+
+        /* This is service-cta */
+            .service-cta {
+                color: white;
+                background-color: #0f172a;
+                padding: 1rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+
+            .cta-container {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+                justify-content: center;
+                align-items: center;
+                gap: 4rem;
+                width: 60%;
+                background-color: #001e4d;
+                margin: 1rem;
+            }
+
+
+            .content h1 {
+                font-size: 1.8rem;
+                font-family: poppins;
+                text-align: left;
+            }
+
+            .content p {
+                font-size: 0.9rem;
+            }
+
+            .cta button {
+                padding: 1.2rem;
+                background-color: #0066ff;
+                border: none;
+                border-radius: 5px;
+                color: white;
+                box-shadow: 3px 4px 8px rgb(0, 102, 255, 0.7);
+                position: relative;
+            }
+
+            .cta p {
+                position: absolute;
+                left: 55%;
+                top: 25%;
+                color: #0066ff;
+                opacity: 0.08;
+            }
+
+            .cta p span {
+                font-size: 17rem;
+            }
+        /* This is the end of service-cta*/
+
+    }
+/* This is the end of large screen sizes*/

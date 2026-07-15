@@ -1,0 +1,204 @@
+{% extends "Portfolio/base.html" %}
+{% load static%}
+{% block title %}<title>Blog</title>{% endblock %}
+{% block extra-css %}
+    <link rel="stylesheet" href="{% static 'css/blog.css' %}">
+    <link rel="stylesheet" href="{% static 'js/blog.js' %}">
+{% endblock %}
+
+
+
+<!-- this is blog hero section-->
+{% block hero %}
+    <div class="hero-container">
+
+    
+
+        <div class="hero-cont">
+
+            <div class="hero-content">
+                <h1>Insights & Strategies</h1>
+                <p>Actionable advice on conversion, positioning, and web
+                    strategy designed for scaling businesses.</p>
+            </div>
+            
+            <div class="search">
+                <span class="material-symbols-outlined">search</span>
+                <input type="text" placeholder="Search articles, guides, and resources...">
+            </div>
+
+        <div class="button-category">
+            {% for v in cat_gory %}
+            <button>{{v.name}}</button>
+            {% endfor %}
+        </div>
+
+        </div><!--hero-cont-->
+        
+    </div><!--hero container-->
+
+    <div class="blog">
+
+        <div class="blog-media">
+            <div class="main-image"><img src="{% static 'images/About.png' %}" alt=""></div>
+        </div>
+
+        <div class="blog-content">
+            <span id="con">Strategy</span>
+            <h1>The 2024 Conversion Architecture Framework: Beyond Buttons</h1>
+            <p>Stop obsessing over hex codes and start focusing on cognitive load. 
+                We break down the exact psychological triggers that
+                turn visitors into loyal customers through strategic positioning.</p>
+
+        <div class="blog-details">
+            
+            <div class="img">
+                <img src="{% static 'images/About.png' %}" alt="">
+            </div>
+
+            <div class="detail-con">
+                <p><small>Emmanuel Matthew</small></p>
+                <div class="p-deta">
+                    <p><small class="p-blog"><span class="material-symbols-outlined">schedule</span>12 min read</small></p>
+                    <p><small class="p-blog"><span class="material-symbols-outlined">schedule</span>May 15, 2024</small></p>
+                </div>
+            </div><!--blog-con-->
+        </div><!--blog-details-->
+
+        <div class="blog-button">
+            <button id="download" style="display: flex; align-items: center;"><span class="material-symbols-outlined">description</span>Download PDF Guide</button>
+            <button id="read-more" style="display: flex; align-items: center;">Read Article<span class="material-symbols-outlined">arrow_right_alt</span></button>
+        </div>
+
+        </div><!--blog-content-->
+    </div> <!--blog-->
+
+
+
+<div class="gridcontainer">
+
+
+<div class="blog-latest">
+    <h3>Latest Insight</h3>
+    <div class="latest-container">
+
+        <div class="latest-1">
+            <div class="la-1-img">
+                <div class="lat-main-img"><img src="{% static 'images/About.png' %}" alt=""></div>
+            </div>
+            <div class="lat-content">
+                <p><small class="p-blog"><span class="material-symbols-outlined">schedule</span>May 15, 2024</small></p>
+                <h1>10 Landing Page Patterns That Convert at 40%+</h1>
+                <p>Analyzing the psychological triggers behind the world's most</p>
+                <div class="lat1icons">
+                    <p class="p-blog"><span class="material-symbols-outlined">download</span><small>842</small></p>
+                    <p class="p-blog"><span class="material-symbols-outlined">favorite</span>842</p>
+                    <p class="p-blog"><span class="material-symbols-outlined">comment</span>842</p>
+                    <p><button id="latest-btn" class="p-blog">Read More <span
+                                class="material-symbols-outlined">arrow_right_alt</span></button></p>
+                </div>
+            </div>
+        </div><!--latest-1-->
+
+
+        <div class="latest-2">
+            <div class="la-1-img">
+                <div class="lat-main-img"><img src="{% static 'images/About.png' %}" alt=""></div>
+            </div>
+            <div class="lat-content">
+                <p><small class="p-blog"><span class="material-symbols-outlined">schedule</span>May 15, 2024</small></p>
+                <h1>10 Landing Page Patterns That Convert at 40%+</h1>
+                <p>Analyzing the psychological triggers behind the world's most</p>
+                <div class="lat1icons">
+                    <p class="p-blog"><span class="material-symbols-outlined">download</span><small>842</small></p>
+                    <p class="p-blog"><span class="material-symbols-outlined">favorite</span>842</p>
+                    <p class="p-blog"><span class="material-symbols-outlined">comment</span>842</p>
+                    <p><button id="latest-btn" class="p-blog">Read More <span
+                                class="material-symbols-outlined">arrow_right_alt</span></button></p>
+                </div>
+            </div>
+        </div><!--latest-2-->
+
+
+        <div class="latest-1">
+            <div class="la-1-img">
+                <div class="lat-main-img"><img src="{% static 'images/About.png' %}" alt=""></div>
+            </div>
+            <div class="lat-content">
+                <p><small class="p-blog"><span class="material-symbols-outlined">schedule</span>May 15, 2024</small></p>
+                <h1>10 Landing Page Patterns That Convert at 40%+</h1>
+                <p>Analyzing the psychological triggers behind the world's most</p>
+                <div class="lat1icons">
+                    <p class="p-blog"><span class="material-symbols-outlined">download</span><small>842</small></p>
+                    <p class="p-blog"><span class="material-symbols-outlined">favorite</span>842</p>
+                    <p class="p-blog"><span class="material-symbols-outlined">comment</span>842</p>
+                    <p><button id="latest-btn" class="p-blog">Read More <span
+                                class="material-symbols-outlined">arrow_right_alt</span></button></p>
+                </div>
+            </div>
+        </div><!--latest-1-->
+        
+
+    </div><!--latest container-->
+
+
+</div> <!--blog-latest-->
+
+
+<!-- this is blog resources-->
+<div class="resources">
+    <h2 class="p-blog"> <span class="material-symbols-outlined">trending_up</span>Popular Resources</h2>
+
+    <div class="popular">
+        
+        <div class="pop1"><h3>The Art of Radical Differentiation <span></span></h3>
+        <p><small class="p-blog"><span class="material-symbols-outlined">download</span>2.1k downloads</small></p></div>
+
+        <div class="pop1"><h3>The Art of Radical Differentiation <span></span></h3>
+        <p><small class="p-blog"><span class="material-symbols-outlined">download</span>2.1k downloads</small></p></div>
+
+        <div class="pop1"><h3>The Art of Radical Differentiation <span></span></h3>
+        <p><small class="p-blog"><span class="material-symbols-outlined">download</span>2.1k downloads</small></p></div>
+
+    </div>
+
+    <div class="categories">
+        <h2>Categories</h2>
+        {% for v in cat_gory %}
+        <strong><p style="display: flex; justify-content: space-between;">{{v.name}} <span>{{v.post_count}}</span></p></strong>
+        {% endfor %}
+    </div>
+
+<div class="news-letter">
+    <h3>Strategy in your inbox</h3>
+    <p>Get bi-weekly insights on positioning and conversion that you won't find on the blog.</p>
+    <input type="text" placeholder="Work Email">
+    <button>Join 12k+ Readers</button>
+    <p><small>No spam. Unsubscribe anytime.</small></p>
+</div>
+
+    
+</div>
+<!-- this is the end of blog resources-->
+
+
+
+
+
+
+</div><!--grid-container-->
+
+
+{% endblock %}
+<!-- this is the end of blog hero section-->
+
+
+
+
+
+
+
+
+{% block extra-js %}
+    <script src="{% static 'js/blog.js' %}"></script>
+{% endblock %}

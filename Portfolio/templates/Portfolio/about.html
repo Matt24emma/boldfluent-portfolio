@@ -1,0 +1,198 @@
+{% extends "Portfolio/base.html" %}
+{% load static %}
+{% block title %}<title>About</title>{% endblock %}
+{% block extra-css %}
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+{% endblock %}
+
+{% block about %}
+
+<div class="hero">
+    <span>
+        <a href="{% url 'portfolio:home' %}">Home</a>
+        <a href="{% url 'portfolio:about' %}">About</a>
+    </span>
+
+    <h1>About Emmanuel Matthew</h1>
+    <div class="hero-icon">
+
+        <p><span style="color: #0066ff;" class="material-symbols-outlined">code</span>Revenue-Focused Web Developer</p>
+    </div>
+</div><!--end of hero-->
+
+
+    <div class="about-sec-container"><!--container-->
+
+
+<div class="about-cont">
+    <div class="about">
+        <h2>I am a Revenue-Focused Web Developer.</h2>
+        <p>My journey in development began with a single realization: code is only as valuable as the business results it
+            produces.
+            While others focus on aesthetic trends or purely technical benchmarks, I dedicate my practice to the
+            intersection of
+            architecture, psychology, and conversion. <br><br>
+    
+            As the founder of BoldFluent Network, I help businesses move beyond the "online brochure" phase. I build
+            platforms that
+            don't just sit there—they sell. They guide users. They reduce friction. They clarify intent.<br><br>
+    
+            <strong>"I don't build 'pretty pages.' I build digital decision systems."</strong><br><br>
+    
+            Every line of CSS I write and every API integration I orchestrate serves a singular purpose: to facilitate a
+            meaningful
+            transaction between your brand and your customer. My approach is holistic, combining deep technical proficiency
+            with
+            strategic business consulting.
+        </p>
+    </div><!--end of about-->
+</div><!--about-cont-->
+
+
+<div class="about-media">
+
+<div class="about-image">
+    <div class="main-image">
+        <img src="{% static 'images/About.png' %}" alt="">
+    </div>
+
+    <div class="about-container">
+        <div class="about-tools">
+            <div class="tool-img"><img src="{% static 'images/About.png' %}" alt=""></div>
+            <div class="tool-detail">
+                <h4>Emmanuel Matthew</h4>
+                <p>Principal @ BoldFluent</p>
+            </div>
+        </div>
+
+        <div class="tools-content">
+            <p>HTML</p>
+            <p>CSS</p>
+            <p>Javascript</p>
+            <p>Django</p>
+        </div>
+    </div>
+
+</div>
+</div><!--about media-->
+
+    </div><!--end of about-sec-container-->
+{% endblock %}
+
+
+
+
+
+<!-- this is service section-->
+{% block service %}
+<!-- this is service container-->
+    <div class="service">
+
+
+    <div class="serv-header">
+        <span style="color: #0066ff;"><strong>Services Integration</strong></span>
+        <h1>What I Do</h1>
+    </div>
+    
+    <div class="container">
+
+        <div class="serv1">
+            <span class="material-symbols-outlined">target</span>
+            <h3>Strategy & Positioning</h3>
+            <p>We define your unique market edge and build a digital foundation that speaks
+                directly to your ideal buyer's pain points.</p>
+        </div>
+        
+        <div class="serv1">
+            <span class="material-symbols-outlined">chart_data</span>
+            <h3>Conversion-Focused Design</h3>
+            <p>Layouts designed by psychology. We use visual hierarchy and cognitive
+               triggers to lead users naturally toward the CTA.</p>
+        </div>
+        
+        <div class="serv1">
+            <span class="material-symbols-outlined">bolt</span>
+            <h3>Implementation & Optimization</h3>
+            <p>High-performance code that loads instantly and scales. 
+               Continuous testing to ensure your funnel stays profitable.</p>
+        </div>
+
+
+    </div>
+
+    </div>
+<!-- this is the end of service container-->
+{% endblock %} <!-- this is the end of service section-->
+
+
+
+
+
+
+
+<!-- this is partner section-->
+{% block partner %}
+    <!-- this is partner container-->
+    <div class="partner">
+
+
+    <div class="serv-header">
+        <span style="color: #0066ff;"><strong>Target Partnerships</strong></span>
+        <h1>Who I Work With</h1>
+    </div>
+    
+    <div class="container">
+
+        <div class="part1">
+            <p class="part"><span class="material-symbols-outlined">group</span><strong>Small Business Owners</strong></p>
+        </div>
+        
+        <div class="part1">
+            <p class="part"><span class="material-symbols-outlined">rocket_launch</span><strong>Founders Launching Offers</strong></p>
+        </div>
+        
+        <div class="part1">
+            <p class="part"><span class="material-symbols-outlined">autorenew</span><strong>Brands with Low Conversions</strong></p>
+        </div>
+
+        <div class="part1">
+            <p class="part"><span class="material-symbols-outlined">check_circle</span><strong>Service Providers Repositioning</strong></p>
+        </div>
+
+    </div>
+
+    </div><!-- this is the end of service container-->
+{% endblock %}
+<!-- this is the end of partnersection-->
+
+
+
+<!-- this is position section-->
+    {% block position %}
+    <div class="position">
+        <span id="post" class="material-symbols-outlined">language</span>
+        <h3>"Every section has intent. Every layout supports clarity.
+            Every element serves a conversion goal."</h3>
+    </div>
+    {% endblock %}<!-- this is the end of position section-->
+
+
+    <!-- this is about-cta-->
+        {% block call %}
+            <div class="call-container">
+
+                
+                    <h1 style="color: white;">If your goal is growth with clarity — let's build something powerful.</h1>
+                <div class="call-butt">
+                    <button style="display: inline-flex; align-items: center;">Work With Me<span class="material-symbols-outlined">chevron_right</span></button>
+                    <button>Available for Q3/Q4 Projects</button>
+                </div>
+                
+
+            </div><!--call-container-->
+        {% endblock %}
+    <!-- this is the end of about-cta-->
+
+
+
+
